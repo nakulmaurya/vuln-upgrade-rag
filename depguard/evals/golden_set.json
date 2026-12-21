@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "description": "50-case golden set scoped to the 19 indexed packages: 30 breaking-change upgrades (30 packages releases verified from the committed fixture corpus) and 20 clean/unanswerable upgrades testing strict abstention.",
+  "indexed_packages": [
+    "accelerate",
+    "aiohttp",
+    "airflow",
+    "ansible",
+    "anyio",
+    "apscheduler",
+    "argon2-cffi",
+    "ariadne",
+    "asyncpg",
+    "attrs",
+    "authlib",
+    "bandit",
+    "black",
+    "build",
+    "cattrs",
+    "celery",
+    "click",
+    "confluent-kafka",
+    "coverage"
+  ],
+  "gates": {
+    "pre_gate_recall_at_5": 0.85,
+    "post_gate_recall_at_5": 0.85,
+    "abstention_precision": 0.9,
+    "citation_validity_rate": 1.0
+  },
+  "cases": [
+    {
+      "id": "breaking-accelerate-0.18.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "0.17.1",
+      "target_version": "0.18.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "0b76774f82715984"
+      ],
+      "notes": "accelerate 0.18.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-accelerate-0.20.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "0.19.0",
+      "target_version": "0.20.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "d30195cd72679917"
+      ],
+      "notes": "accelerate 0.20.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-accelerate-1.7.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "1.6.0",
+      "target_version": "1.7.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c8d4a8bc21a1f66e"
+      ],
+      "notes": "accelerate 1.7.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-accelerate-1.8.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "1.7.0",
+      "target_version": "1.8.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "5a922e0811742a26"
+      ],
+      "notes": "accelerate 1.8.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-accelerate-1.9.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "1.8.1",
+      "target_version": "1.9.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "9e6539475654f152"
+      ],
+      "notes": "accelerate 1.9.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-airflow-1.20.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "1.19.0",
+      "target_version": "1.20.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "63a50d8fc8b80eee",
+        "31630b787112b763"
+      ],
+      "notes": "airflow 1.20.0 release: 2 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-airflow-2.7.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "2.6.3",
+      "target_version": "2.7.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "b4d9b25dca021fde",
+        "807804158df1c830",
+        "cc425a01f7f1eed5"
+      ],
+      "notes": "airflow 2.7.0 release: 3 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-airflow-2.9.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "2.8.4",
+      "target_version": "2.9.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "e0341a263c6ad37d"
+      ],
+      "notes": "airflow 2.9.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-airflow-2.11.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "2.10.5",
+      "target_version": "2.11.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "4bde46c0f803ebed"
+      ],
+      "notes": "airflow 2.11.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-airflow-3.1.3",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "3.1.2",
+      "target_version": "3.1.3",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "2c2f881492f96aaf"
+      ],
+      "notes": "airflow 3.1.3 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-airflow-3.2.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "3.1.8",
+      "target_version": "3.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c026d5e5a1146247",
+        "dcc73ccafe608d97",
+        "a44fb9ec9b53ce40",
+        "348149525db747d4",
+        "17619d6e12ddb31b"
+      ],
+      "notes": "airflow 3.2.0 release: 5 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-argon2-cffi-21.2.0",
+      "kind": "breaking",
+      "package": "argon2-cffi",
+      "current_version": "21.1.0",
+      "target_version": "21.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "6e53b7cbc2d5dfd7"
+      ],
+      "notes": "argon2-cffi 21.2.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-argon2-cffi-23.1.0",
+      "kind": "breaking",
+      "package": "argon2-cffi",
+      "current_version": "21.3.0",
+      "target_version": "23.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "fbd605bf37a73fa0",
+        "d0a593d1f157502b"
+      ],
+      "notes": "argon2-cffi 23.1.0 release: 2 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-ariadne-1.0.0",
+      "kind": "breaking",
+      "package": "ariadne",
+      "current_version": "0.29.0",
+      "target_version": "1.0.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "f79a3904a3bc4eac"
+      ],
+      "notes": "ariadne 1.0.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-21.3.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "21.2.0",
+      "target_version": "21.3.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c74f0ddc4b91b7ca"
+      ],
+      "notes": "attrs 21.3.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-22.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "21.4.0",
+      "target_version": "22.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "feb14805f1061256"
+      ],
+      "notes": "attrs 22.1.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-22.2.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "22.1.0",
+      "target_version": "22.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "7dff8bcee0ca836d",
+        "311cd9bda74f5e7e"
+      ],
+      "notes": "attrs 22.2.0 release: 2 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-23.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "22.2.0",
+      "target_version": "23.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "12356e7b7a685084",
+        "42637eb310214810"
+      ],
+      "notes": "attrs 23.1.0 release: 2 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-24.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "23.2.0",
+      "target_version": "24.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c82595d35b2ddeb1",
+        "60fc0081b1406e7e"
+      ],
+      "notes": "attrs 24.1.0 release: 2 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-24.2.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "24.1.0",
+      "target_version": "24.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "e2dd61b2106f60ea"
+      ],
+      "notes": "attrs 24.2.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-24.3.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "24.2.0",
+      "target_version": "24.3.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "e971de54abba9232"
+      ],
+      "notes": "attrs 24.3.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-25.4.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "25.3.0",
+      "target_version": "25.4.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "8e3b3f1b37697d79"
+      ],
+      "notes": "attrs 25.4.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-attrs-26.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "25.4.0",
+      "target_version": "26.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "913e48db59f8f288"
+      ],
+      "notes": "attrs 26.1.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-authlib-1.1.0",
+      "kind": "breaking",
+      "package": "authlib",
+      "current_version": "1.0.1",
+      "target_version": "1.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "6426c328c9f0334c"
+      ],
+      "notes": "authlib 1.1.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-authlib-1.3.0",
+      "kind": "breaking",
+      "package": "authlib",
+      "current_version": "1.2.1",
+      "target_version": "1.3.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "405512ec2f630882"
+      ],
+      "notes": "authlib 1.3.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-authlib-1.4.0",
+      "kind": "breaking",
+      "package": "authlib",
+      "current_version": "1.3.2",
+      "target_version": "1.4.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "7a17887f13febe63"
+      ],
+      "notes": "authlib 1.4.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-aiohttp-3.10.0",
+      "kind": "breaking",
+      "package": "aiohttp",
+      "current_version": "3.9.5",
+      "target_version": "3.10.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "a0ff455671796cb5"
+      ],
+      "notes": "aiohttp 3.10.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-aiohttp-3.11.0",
+      "kind": "breaking",
+      "package": "aiohttp",
+      "current_version": "3.10.11",
+      "target_version": "3.11.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "59e5bfd386b3eec2"
+      ],
+      "notes": "aiohttp 3.11.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-aiohttp-3.14.0",
+      "kind": "breaking",
+      "package": "aiohttp",
+      "current_version": "3.13.5",
+      "target_version": "3.14.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "a08fad472ff84258"
+      ],
+      "notes": "aiohttp 3.14.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "breaking-anyio-4.0.0",
+      "kind": "breaking",
+      "package": "anyio",
+      "current_version": "0.0.0",
+      "target_version": "4.0.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "282912b4f589b8b7"
+      ],
+      "notes": "anyio 4.0.0 release: 1 breaking/deprecation chunk(s) selected from the fixture corpus."
+    },
+    {
+      "id": "clean-confluent-kafka-2.13.2",
+      "kind": "clean",
+      "package": "confluent-kafka",
+      "current_version": "2.13.0",
+      "target_version": "2.13.2",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "confluent-kafka 2.13.2 is a clean release with 4 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-aiohttp-3.13.5",
+      "kind": "clean",
+      "package": "aiohttp",
+      "current_version": "3.13.4",
+      "target_version": "3.13.5",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "aiohttp 3.13.5 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-ansible-2.22.1",
+      "kind": "clean",
+      "package": "ansible",
+      "current_version": "2.22.0",
+      "target_version": "2.22.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "ansible 2.22.1 is a clean release with 2 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-anyio-4.15.1",
+      "kind": "clean",
+      "package": "anyio",
+      "current_version": "4.15.0",
+      "target_version": "4.15.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "anyio 4.15.1 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-apscheduler-3.11.1",
+      "kind": "clean",
+      "package": "apscheduler",
+      "current_version": "3.11.0",
+      "target_version": "3.11.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "apscheduler 3.11.1 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-argon2-cffi-21.3.0",
+      "kind": "clean",
+      "package": "argon2-cffi",
+      "current_version": "21.2.0",
+      "target_version": "21.3.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "argon2-cffi 21.3.0 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-ariadne-0.28.0",
+      "kind": "clean",
+      "package": "ariadne",
+      "current_version": "0.27.1",
+      "target_version": "0.28.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "ariadne 0.28.0 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-asyncpg-0.23.0",
+      "kind": "clean",
+      "package": "asyncpg",
+      "current_version": "0.22.0",
+      "target_version": "0.23.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "asyncpg 0.23.0 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-attrs-23.2.0",
+      "kind": "clean",
+      "package": "attrs",
+      "current_version": "23.1.0",
+      "target_version": "23.2.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "attrs 23.2.0 is a clean release with 5 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-authlib-1.9.9",
+      "kind": "clean",
+      "package": "authlib",
+      "current_version": "1.9.8",
+      "target_version": "1.9.9",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "authlib 1.9.9 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-bandit-1.9.1",
+      "kind": "clean",
+      "package": "bandit",
+      "current_version": "1.9.0",
+      "target_version": "1.9.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "bandit 1.9.1 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-black-26.3.1",
+      "kind": "clean",
+      "package": "black",
+      "current_version": "26.3.0",
+      "target_version": "26.3.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "black 26.3.1 is a clean release with 3 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-build-1.6.1",
+      "kind": "clean",
+      "package": "build",
+      "current_version": "1.6.0",
+      "target_version": "1.6.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "build 1.6.1 is a clean release with 2 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-cattrs-25.1.1",
+      "kind": "clean",
+      "package": "cattrs",
+      "current_version": "25.1.0",
+      "target_version": "25.1.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "cattrs 25.1.1 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-celery-5.6.2",
+      "kind": "clean",
+      "package": "celery",
+      "current_version": "5.6.1",
+      "target_version": "5.6.2",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "celery 5.6.2 is a clean release with 2 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "clean-click-8.1.7",
+      "kind": "clean",
+      "package": "click",
+      "current_version": "8.1.6",
+      "target_version": "8.1.7",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "click 8.1.7 is a clean release with 1 non-breaking chunk(s); the gate must abstain."
+    },
+    {
+      "id": "unanswerable-aiohttp-3.14.6",
+      "kind": "unanswerable",
+      "package": "aiohttp",
+      "current_version": "3.14.5",
+      "target_version": "3.14.6",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "aiohttp has no indexed release in (3.14.5, 3.14.6]; empty evidence window must abstain."
+    },
+    {
+      "id": "unanswerable-anyio-4.16.1",
+      "kind": "unanswerable",
+      "package": "anyio",
+      "current_version": "4.16.0",
+      "target_version": "4.16.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "anyio has no indexed release in (4.16.0, 4.16.1]; empty evidence window must abstain."
+    },
+    {
+      "id": "unanswerable-black-26.12.1",
+      "kind": "unanswerable",
+      "package": "black",
+      "current_version": "26.12.0",
+      "target_version": "26.12.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "black has no indexed release in (26.12.0, 26.12.1]; empty evidence window must abstain."
+    },
+    {
+      "id": "unanswerable-coverage-7.18.1",
+      "kind": "unanswerable",
+      "package": "coverage",
+      "current_version": "7.18.0",
+      "target_version": "7.18.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "notes": "coverage has no indexed release in (7.18.0, 7.18.1]; empty evidence window must abstain."
+    }
+  ]
+}

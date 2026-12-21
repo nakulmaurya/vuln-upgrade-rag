@@ -1,0 +1,117 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: depguard/requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r depguard/requirements.txt
+
+      - name: Validate golden set against fixture corpus
+        run: python -m depguard.evals.build_golden_set --validate
+
+      - name: Run unit tests
+        run: python -m pytest -q
+
+  evals:
+    name: Golden-set eval gates
+    needs: tests
+    runs-on: ubuntu-latest
+    services:
+      qdrant:
+        image: qdrant/qdrant:v1.20.4
+        ports:
+          - 6333:6333
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: depguard/requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r depguard/requirements.txt
+
+      - name: Cache ONNX models
+        uses: actions/cache@v4
+        with:
+          path: depguard/models
+          key: depguard-onnx-models-v1
+
+      - name: Download ONNX models (cache miss only)
+        run: |
+          set -euo pipefail
+          mkdir -p depguard/models/bge-small-en-v1.5 depguard/models/ms-marco-MiniLM-L-6-v2
+          if [ ! -f depguard/models/bge-small-en-v1.5/model.onnx ]; then
+            curl -fsSL -o depguard/models/bge-small-en-v1.5/model.onnx \
+              https://huggingface.co/Xenova/bge-small-en-v1.5/resolve/main/onnx/model.onnx
+            curl -fsSL -o depguard/models/bge-small-en-v1.5/tokenizer.json \
+              https://huggingface.co/Xenova/bge-small-en-v1.5/resolve/main/tokenizer.json
+          fi
+          if [ ! -f depguard/models/ms-marco-MiniLM-L-6-v2/model.onnx ]; then
+            curl -fsSL -o depguard/models/ms-marco-MiniLM-L-6-v2/model.onnx \
+              https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/main/onnx/model.onnx
+            curl -fsSL -o depguard/models/ms-marco-MiniLM-L-6-v2/tokenizer.json \
+              https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/main/tokenizer.json
+          fi
+
+      - name: Wait for Qdrant
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:6333/readyz > /dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Qdrant did not become ready" >&2
+          exit 1
+
+      - name: Run golden-set evaluations
+        run: |
+          set -euo pipefail
+          python -m depguard.evals.run_evals \
+            --qdrant-url http://localhost:6333 \
+            --json-out eval_report.json \
+            --md-out eval_report.md
+
+      - name: Publish eval summary
+        if: always()
+        run: |
+          if [ -f eval_report.md ]; then
+            cat eval_report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: |
+            eval_report.json
+            eval_report.md
+          if-no-files-found: ignore

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'">
+  <title>DepGuard — Know what breaks before you upgrade</title>
+  <meta name="description" content="DepGuard checks a Python dependency manifest for known CVEs and returns cited breaking changes between your pinned versions and the minimal safe upgrade target.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M16 6l7 3v6.2c0 4.3-2.9 7.8-7 9.8-4.1-2-7-5.5-7-9.8V9l7-3z' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M12.6 15.8l2.4 2.4 4.4-4.6' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" focusable="false">
+            <path d="M16 4l9 3.9v7.6c0 5.4-3.7 9.8-9 12.5-5.3-2.7-9-7.1-9-12.5V7.9L16 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+            <path d="M11.6 15.6l3 3 5.4-5.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <h1 class="brand-name">DepGuard</h1>
+          <p class="brand-tagline">Know what breaks before you upgrade.</p>
+        </div>
+      </div>
+      <span class="platform-badge">
+        <span class="platform-dot" aria-hidden="true"></span>
+        Python / PyPI
+      </span>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="layout">
+      <section class="card editor-card" aria-labelledby="editor-heading">
+        <div class="card-head">
+          <h2 id="editor-heading">Manifest</h2>
+          <p class="card-sub">Paste a pinned manifest, upload a file, or start from a sample.</p>
+        </div>
+
+        <div class="samples">
+          <div class="samples-head">
+            <h3 class="samples-title">Sample manifests</h3>
+            <span id="samples-note" class="note" role="status" aria-live="polite"></span>
+          </div>
+          <div id="samples-list" class="sample-list" aria-busy="true">
+            <p class="samples-loading">Loading samples…</p>
+          </div>
+        </div>
+
+        <form id="manifest-form" class="manifest-form" novalidate>
+          <div class="field-row">
+            <div class="field field-filename">
+              <label for="manifest-filename">Filename</label>
+              <input id="manifest-filename" name="filename" type="text" value="requirements.txt" autocomplete="off" spellcheck="false" aria-describedby="filename-hint">
+            </div>
+            <div class="field field-file">
+              <span class="field-label">Upload</span>
+              <input id="file-input" class="visually-hidden" type="file" accept=".txt,.toml,.in">
+              <label class="btn btn-ghost btn-file" for="file-input">Choose file…</label>
+            </div>
+          </div>
+          <p id="filename-hint" class="hint"><code>requirements.txt</code> and <code>pyproject.toml</code> are supported. Only exact pins are checked; ranges and VCS URLs are skipped.</p>
+
+          <div class="field">
+            <label for="manifest-content">Manifest contents</label>
+            <textarea id="manifest-content" name="content" rows="14" spellcheck="false" wrap="soft" autocomplete="off" placeholder="httpx==0.23.0&#10;pydantic==1.10.13&#10;requests==2.31.0"></textarea>
+          </div>
+
+          <p id="editor-message" class="editor-message" role="status" aria-live="polite" hidden></p>
+
+          <div class="actions">
+            <button id="analyze-btn" class="btn btn-primary" type="submit" disabled>
+              <span id="analyze-spinner" class="spinner spinner-sm" aria-hidden="true" hidden></span>
+              <span id="analyze-label">Analyze manifest</span>
+            </button>
+            <span class="kbd-hint"><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>Enter</kbd></span>
+          </div>
+        </form>
+      </section>
+
+      <section class="card results-card" aria-labelledby="results-heading" aria-busy="false">
+        <div class="card-head">
+          <h2 id="results-heading">Results</h2>
+          <p class="card-sub">Cited breaking changes between your pinned version and the minimal safe target.</p>
+        </div>
+
+        <div id="error-banner" class="alert" role="alert" hidden>
+          <p class="alert-title">Analysis failed</p>
+          <p id="error-message" class="alert-message"></p>
+          <p id="error-meta" class="alert-meta" hidden></p>
+          <p class="alert-hint">Check the manifest and try again.</p>
+        </div>
+
+        <p id="results-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+        <div id="results-empty" class="empty-state">
+          <span class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40" focusable="false">
+              <rect x="8" y="6" width="32" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2"></rect>
+              <path d="M15 16h18M15 23h18M15 30h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+              <circle cx="33" cy="33" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+              <path d="M38 38l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+          </span>
+          <p class="empty-title">No analysis yet</p>
+          <p id="results-empty-text" class="empty-text">Paste a manifest or load a sample, then run an analysis to see CVEs and cited breaking changes.</p>
+        </div>
+
+        <div id="results-loading" class="loading" hidden>
+          <div class="loading-head">
+            <span class="spinner" aria-hidden="true"></span>
+            <p class="loading-text">Checking OSV, retrieving changelogs, reranking, synthesizing…</p>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton skeleton-line w-40"></div>
+            <div class="skeleton skeleton-line w-80"></div>
+            <div class="skeleton skeleton-line w-60"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton skeleton-line w-30"></div>
+            <div class="skeleton skeleton-line w-70"></div>
+            <div class="skeleton skeleton-line w-50"></div>
+          </div>
+        </div>
+
+        <div id="results-content" hidden>
+          <div id="summary" class="summary"></div>
+          <div id="results-list" class="results-list"></div>
+          <details id="telemetry" class="telemetry" hidden>
+            <summary class="telemetry-summary">
+              <span class="telemetry-title">Telemetry</span>
+              <span id="telemetry-sub" class="telemetry-sub"></span>
+            </summary>
+            <div id="telemetry-body" class="telemetry-body"></div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <section class="card explainer" aria-labelledby="how-heading">
+      <details class="how">
+        <summary id="how-heading" class="how-summary">How it works</summary>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <div>
+              <p class="step-title">Parse</p>
+              <p class="step-text">Extract exact pins from <code>requirements.txt</code> or <code>pyproject.toml</code>.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <div>
+              <p class="step-title">OSV lookup</p>
+              <p class="step-text">Batch-query OSV for known CVEs and compute the minimal safe target version.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <p class="step-title">Retrieve &amp; rerank</p>
+              <p class="step-text">Version-bounded hybrid retrieval (BM25 + dense) over curated changelogs, then cross-encoder rerank.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">4</span>
+            <div>
+              <p class="step-title">Synthesize</p>
+              <p class="step-text">Return cited breaking changes, or explicitly abstain when the evidence is missing.</p>
+            </div>
+          </li>
+        </ol>
+      </details>
+
+      <div class="legend" role="group" aria-label="Package status legend">
+        <h3 class="legend-title">Sample statuses</h3>
+        <ul class="legend-list">
+          <li class="legend-item">
+            <span class="badge badge-danger">Upgrade required</span>
+            <span class="legend-text">Vulnerable; upgrade needed. Cited changes below.</span>
+          </li>
+          <li class="legend-item">
+            <span class="badge badge-success">Safe</span>
+            <span class="legend-text">No known vulnerabilities for the pinned version.</span>
+          </li>
+          <li class="legend-item">
+            <span class="badge badge-neutral">Abstained</span>
+            <span class="legend-text">Vulnerable, but no trustworthy breaking-change evidence.</span>
+          </li>
+          <li class="legend-item">
+            <span class="badge badge-violet">Not indexed</span>
+            <span class="legend-text">Changelog not in the corpus; CVEs are still reported.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>DepGuard · zero-login demo. No account required; each manifest is analyzed on request.</p>
+    <p class="footer-fine">Python / PyPI packages only · cited changelog excerpts · deterministic OSV checks</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Ingestion artifacts (downloaded model data, not source)
+models/
+
+# Env & IDE
+.env
+.idea/
+.vscode/

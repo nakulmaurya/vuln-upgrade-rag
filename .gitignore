@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local non-source artifacts: fetched changelog corpus and ONNX models.
+# (The small CI fixture corpus under depguard/evals/fixture_corpus/ is tracked.)
+data/corpus/
+depguard/models/
+
+# Env & IDE
+.env
+.idea/
+.vscode/

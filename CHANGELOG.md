@@ -94,3 +94,14 @@
 - depguard/tests/conftest.py Qdrant container management (testcontainers, fallback GenericContainer)
 - Root DESIGN.md product design document present (v1.0, Dec 2026 target launch)
 - design.md reference maintained throughout all changes
+
+## chore: packaging, docs, and load-test deliverables
+- requirements.txt: add API runtime deps (fastapi>=0.110, uvicorn>=0.29, structlog>=24.1)
+- add depguard/.dockerignore (excludes models/, caches, .env)
+- .gitignore: ignore local Qdrant runtime dirs and eval/load-test output files
+- remove empty depguard/README.md + depguard/DESIGN.md and orphan depguard/web/index.html (API serves api/static)
+- fix stale tests: test_api.client_for allows indexed_packages override; await async build_container in test_api_container
+- README.md: overview, architecture, quickstart, API, env table, Docker/Cloud Run, eval gates + local results, load test, CI, limitations
+- depguard/evals/reports/eval_report.{json,md}: local gate run PASS (pre/post Recall@5 0.9733, abstention precision 1.0000, 20/20 clean abstained, 29/30 breaking perfect)
+- depguard/loadtest/k6_script.js: 25 VUs / 60s POST /v1/analyze load test with 0% failed-request threshold
+- 294 passed, 16 skipped, 4 deselected (live tests excluded)

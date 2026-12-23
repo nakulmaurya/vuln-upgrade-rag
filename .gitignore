@@ -15,3 +15,14 @@ depguard/models/
 .env
 .idea/
 .vscode/
+
+# Local Qdrant runtime data (start Qdrant with its own working directory)
+/.qdrant-initialized
+/storage/
+/snapshots/
+
+# Local eval & load-test output artifacts
+/eval_report.json
+/eval_report.md
+/depguard/loadtest/*.json
+/depguard/loadtest/*.log

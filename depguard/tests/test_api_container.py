@@ -309,7 +309,7 @@ async def test_build_container_wires_real_stack_via_fakes(monkeypatch):
     monkeypatch.setattr(container_mod, "build_llm", lambda settings: FakeLLM())
 
     settings = Settings(redis_url="redis://fake:6379/3", qdrant_url="http://fake:6333")
-    container = build_container(settings)
+    container = await build_container(settings)
 
     assert isinstance(container, AppContainer)
     assert isinstance(container.service, AnalyzeService)

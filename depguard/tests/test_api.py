@@ -96,7 +96,8 @@ def client_for(**kwargs) -> TestClient:
     service = kwargs.pop("service", None)
     if service is None:
         service = FakeService()
-    app = create_app(service=service, indexed_packages=3, **kwargs)
+    kwargs.setdefault("indexed_packages", 3)
+    app = create_app(service=service, **kwargs)
     return TestClient(app)
 
 

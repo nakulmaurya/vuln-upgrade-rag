@@ -1,0 +1,11 @@
+# Build context is the depguard/ package directory.
+# ONNX weights are downloaded fresh by the Dockerfile builder stage.
+models/
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.git/
+.env

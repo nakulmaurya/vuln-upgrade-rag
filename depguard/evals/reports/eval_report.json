@@ -1,0 +1,2232 @@
+{
+  "metrics": {
+    "pre_gate_recall_at_5": 0.9733333333333333,
+    "post_gate_recall_at_5": 0.9733333333333333,
+    "abstention_precision": 1.0,
+    "citation_validity_rate": 1.0,
+    "breaking_cases": 30,
+    "clean_cases": 20,
+    "breaking_pre_gate_perfect": 29,
+    "breaking_post_gate_perfect": 29,
+    "clean_abstained": 20,
+    "citations_returned": 0
+  },
+  "gates": {
+    "pre_gate_recall_at_5": true,
+    "post_gate_recall_at_5": true,
+    "abstention_precision": true,
+    "citation_validity_rate": true
+  },
+  "gate_thresholds": {
+    "pre_gate_recall_at_5": 0.85,
+    "post_gate_recall_at_5": 0.85,
+    "abstention_precision": 0.9,
+    "citation_validity_rate": 1.0
+  },
+  "passed": true,
+  "cases": [
+    {
+      "id": "breaking-accelerate-0.18.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "0.17.1",
+      "target_version": "0.18.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "0b76774f82715984"
+      ],
+      "pre_gate_chunk_ids": [
+        "0b76774f82715984",
+        "28ef16c66c5b04e4",
+        "df8fc27a342b6554",
+        "603803e683fc0a2a",
+        "7cf7011b347ae40c"
+      ],
+      "pre_gate_scores": {
+        "0b76774f82715984": 0.99964,
+        "28ef16c66c5b04e4": 0.000638,
+        "df8fc27a342b6554": 0.00014,
+        "603803e683fc0a2a": 2.7e-05,
+        "7cf7011b347ae40c": 2e-05
+      },
+      "post_gate_chunk_ids": [
+        "0b76774f82715984"
+      ],
+      "post_gate_scores": {
+        "0b76774f82715984": 0.99964
+      },
+      "candidate_chunk_ids": [
+        "0b76774f82715984",
+        "df8fc27a342b6554",
+        "7cf7011b347ae40c",
+        "28ef16c66c5b04e4",
+        "603803e683fc0a2a"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 5,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-accelerate-0.20.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "0.19.0",
+      "target_version": "0.20.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "d30195cd72679917"
+      ],
+      "pre_gate_chunk_ids": [
+        "d30195cd72679917",
+        "c312afa0d634cd58",
+        "7b6670cb11720117",
+        "b6057e4addbfbf76",
+        "0e097452dcd1c99b"
+      ],
+      "pre_gate_scores": {
+        "d30195cd72679917": 0.998621,
+        "c312afa0d634cd58": 0.109072,
+        "7b6670cb11720117": 0.005314,
+        "b6057e4addbfbf76": 0.000491,
+        "0e097452dcd1c99b": 0.000113
+      },
+      "post_gate_chunk_ids": [
+        "d30195cd72679917"
+      ],
+      "post_gate_scores": {
+        "d30195cd72679917": 0.998621
+      },
+      "candidate_chunk_ids": [
+        "d30195cd72679917",
+        "0e097452dcd1c99b",
+        "b6057e4addbfbf76",
+        "7b6670cb11720117",
+        "c312afa0d634cd58",
+        "239b62db25aa2ddf",
+        "325e5eb31a118ad2",
+        "c41cfc4566c2a7a2",
+        "e8d9eabadf3022be",
+        "ad0c5948e15be4d1",
+        "9d9c923e02c7fe43",
+        "91d48223bd2945e4"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 12,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-accelerate-1.7.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "1.6.0",
+      "target_version": "1.7.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c8d4a8bc21a1f66e"
+      ],
+      "pre_gate_chunk_ids": [
+        "c8d4a8bc21a1f66e",
+        "c12513e8cc2a3649",
+        "385e8fd1c3d35f33",
+        "47e56ee334370082",
+        "d1278918b899144c"
+      ],
+      "pre_gate_scores": {
+        "c8d4a8bc21a1f66e": 0.997646,
+        "c12513e8cc2a3649": 0.000563,
+        "385e8fd1c3d35f33": 0.000366,
+        "47e56ee334370082": 8.9e-05,
+        "d1278918b899144c": 8.6e-05
+      },
+      "post_gate_chunk_ids": [
+        "c8d4a8bc21a1f66e"
+      ],
+      "post_gate_scores": {
+        "c8d4a8bc21a1f66e": 0.997646
+      },
+      "candidate_chunk_ids": [
+        "c8d4a8bc21a1f66e",
+        "c12513e8cc2a3649",
+        "385e8fd1c3d35f33",
+        "47e56ee334370082",
+        "60f0947219518d1b",
+        "57cca30331c2f01a",
+        "d1278918b899144c",
+        "0642f4001cc81026",
+        "5b2b97ed9b8d98c6",
+        "cef1ebe32cf20b71",
+        "8ee43e81a9396c0e"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 11,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-accelerate-1.8.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "1.7.0",
+      "target_version": "1.8.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "5a922e0811742a26"
+      ],
+      "pre_gate_chunk_ids": [
+        "5a922e0811742a26",
+        "8e8a8d026f66ce7b",
+        "e4dcdf26f83e56ec",
+        "ed96eaa70609ec83",
+        "f30df7acd1cb6f86"
+      ],
+      "pre_gate_scores": {
+        "5a922e0811742a26": 0.989363,
+        "8e8a8d026f66ce7b": 0.010264,
+        "e4dcdf26f83e56ec": 3.8e-05,
+        "ed96eaa70609ec83": 3.7e-05,
+        "f30df7acd1cb6f86": 3e-05
+      },
+      "post_gate_chunk_ids": [
+        "5a922e0811742a26"
+      ],
+      "post_gate_scores": {
+        "5a922e0811742a26": 0.989363
+      },
+      "candidate_chunk_ids": [
+        "5a922e0811742a26",
+        "8e8a8d026f66ce7b",
+        "97f14aaf939ae1de",
+        "ed96eaa70609ec83",
+        "e4dcdf26f83e56ec",
+        "5f0560c898bcd0c2",
+        "f30df7acd1cb6f86",
+        "cd3dcf95661a2724"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 8,
+      "sparse_count": 1
+    },
+    {
+      "id": "breaking-accelerate-1.9.0",
+      "kind": "breaking",
+      "package": "accelerate",
+      "current_version": "1.8.1",
+      "target_version": "1.9.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "9e6539475654f152"
+      ],
+      "pre_gate_chunk_ids": [
+        "9e6539475654f152",
+        "16bd749064813bba",
+        "1d29564bb2a4ddd6",
+        "a3a0ecdce7ad22a7",
+        "04a2807c02ec7504"
+      ],
+      "pre_gate_scores": {
+        "9e6539475654f152": 0.999186,
+        "16bd749064813bba": 0.002163,
+        "1d29564bb2a4ddd6": 9.7e-05,
+        "a3a0ecdce7ad22a7": 5.9e-05,
+        "04a2807c02ec7504": 3.6e-05
+      },
+      "post_gate_chunk_ids": [
+        "9e6539475654f152"
+      ],
+      "post_gate_scores": {
+        "9e6539475654f152": 0.999186
+      },
+      "candidate_chunk_ids": [
+        "9e6539475654f152",
+        "16bd749064813bba",
+        "a3a0ecdce7ad22a7",
+        "fb51866b8b3017f0",
+        "1d29564bb2a4ddd6",
+        "04a2807c02ec7504",
+        "80c9d2bc1f3927f5"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 1
+    },
+    {
+      "id": "breaking-airflow-1.20.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "1.19.0",
+      "target_version": "1.20.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "63a50d8fc8b80eee",
+        "31630b787112b763"
+      ],
+      "pre_gate_chunk_ids": [
+        "fe79e2c46922b616",
+        "4488fed63ebf27bf",
+        "63a50d8fc8b80eee",
+        "31630b787112b763",
+        "e47e0ea558ce2d73"
+      ],
+      "pre_gate_scores": {
+        "fe79e2c46922b616": 0.972794,
+        "4488fed63ebf27bf": 0.785634,
+        "63a50d8fc8b80eee": 0.770926,
+        "31630b787112b763": 0.664358,
+        "e47e0ea558ce2d73": 0.662879
+      },
+      "post_gate_chunk_ids": [
+        "fe79e2c46922b616",
+        "4488fed63ebf27bf",
+        "63a50d8fc8b80eee",
+        "31630b787112b763",
+        "e47e0ea558ce2d73"
+      ],
+      "post_gate_scores": {
+        "fe79e2c46922b616": 0.972794,
+        "4488fed63ebf27bf": 0.785634,
+        "63a50d8fc8b80eee": 0.770926,
+        "31630b787112b763": 0.664358,
+        "e47e0ea558ce2d73": 0.662879
+      },
+      "candidate_chunk_ids": [
+        "fe79e2c46922b616",
+        "4488fed63ebf27bf",
+        "31630b787112b763",
+        "63a50d8fc8b80eee",
+        "9e1f320eb511c6ae",
+        "e47e0ea558ce2d73",
+        "982692be9c6ef166",
+        "0cc9ee06b0bc30a7",
+        "3e149e992e8ba7b2",
+        "556c67ada34731bc",
+        "0b67f712c8adf2a8",
+        "512e86e29796892a",
+        "55050d3ee6f6bd29",
+        "8dc82cb190d488ce",
+        "392eead4a6051ffe"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 15,
+      "sparse_count": 5
+    },
+    {
+      "id": "breaking-airflow-2.7.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "2.6.3",
+      "target_version": "2.7.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "b4d9b25dca021fde",
+        "807804158df1c830",
+        "cc425a01f7f1eed5"
+      ],
+      "pre_gate_chunk_ids": [
+        "807804158df1c830",
+        "cc425a01f7f1eed5",
+        "d07acb6e06a00913",
+        "b4d9b25dca021fde",
+        "bd1866da19d87c3c"
+      ],
+      "pre_gate_scores": {
+        "807804158df1c830": 0.994706,
+        "cc425a01f7f1eed5": 0.930715,
+        "d07acb6e06a00913": 0.470265,
+        "b4d9b25dca021fde": 0.421997,
+        "bd1866da19d87c3c": 0.30255
+      },
+      "post_gate_chunk_ids": [
+        "807804158df1c830",
+        "cc425a01f7f1eed5",
+        "d07acb6e06a00913",
+        "b4d9b25dca021fde"
+      ],
+      "post_gate_scores": {
+        "807804158df1c830": 0.994706,
+        "cc425a01f7f1eed5": 0.930715,
+        "d07acb6e06a00913": 0.470265,
+        "b4d9b25dca021fde": 0.421997
+      },
+      "candidate_chunk_ids": [
+        "2d07f8140d4c25cf",
+        "807804158df1c830",
+        "d07acb6e06a00913",
+        "cc425a01f7f1eed5",
+        "435a1d63d00564e8",
+        "15e49b10a0a106d1",
+        "d929fcf8943a81d3",
+        "b4d9b25dca021fde",
+        "bd1866da19d87c3c",
+        "ca3ff6aa89ea02fb",
+        "a667ca3abf6c24f6",
+        "1eeb0c98c7211835",
+        "29a4da1ee0c3d45a",
+        "7f8fbecd49eb924d",
+        "ae95891a267a7920",
+        "2457aaa0fb3b6d75",
+        "84be04fdbce80280",
+        "dd287b421ecb25ee",
+        "84a01061caf4d462",
+        "c9fb8cfa733859b5"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 20,
+      "sparse_count": 4
+    },
+    {
+      "id": "breaking-airflow-2.9.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "2.8.4",
+      "target_version": "2.9.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "e0341a263c6ad37d"
+      ],
+      "pre_gate_chunk_ids": [
+        "bec5e81b051864ad",
+        "e0341a263c6ad37d",
+        "bdf04a6b358b616b",
+        "298bcb148377154c",
+        "3c291fdf16be2bb6"
+      ],
+      "pre_gate_scores": {
+        "bec5e81b051864ad": 0.778362,
+        "e0341a263c6ad37d": 0.541395,
+        "bdf04a6b358b616b": 0.113003,
+        "298bcb148377154c": 0.048082,
+        "3c291fdf16be2bb6": 0.021223
+      },
+      "post_gate_chunk_ids": [
+        "bec5e81b051864ad",
+        "e0341a263c6ad37d"
+      ],
+      "post_gate_scores": {
+        "bec5e81b051864ad": 0.778362,
+        "e0341a263c6ad37d": 0.541395
+      },
+      "candidate_chunk_ids": [
+        "bec5e81b051864ad",
+        "e0341a263c6ad37d",
+        "bdf04a6b358b616b",
+        "298bcb148377154c",
+        "8229f3559fbbd90c",
+        "a3569cad5cf6eff1",
+        "34027c8da8165c88",
+        "3c291fdf16be2bb6",
+        "f21a947d734fd2d6",
+        "9239c061521702c4",
+        "97f8008bab4a52b2",
+        "ba8ae92dead33b3c",
+        "eeba0d4c92f49fd2",
+        "cbd674b08ae95cea",
+        "e6be36029276317e",
+        "96f36266a9686f65"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 16,
+      "sparse_count": 5
+    },
+    {
+      "id": "breaking-airflow-2.11.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "2.10.5",
+      "target_version": "2.11.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "4bde46c0f803ebed"
+      ],
+      "pre_gate_chunk_ids": [
+        "62abc2fa52e4f140",
+        "4bde46c0f803ebed",
+        "e341e16f5f5826e6",
+        "a0d984a28508755a",
+        "7c7622c0f94fd82a"
+      ],
+      "pre_gate_scores": {
+        "62abc2fa52e4f140": 0.899288,
+        "4bde46c0f803ebed": 0.857813,
+        "e341e16f5f5826e6": 0.036576,
+        "a0d984a28508755a": 0.000285,
+        "7c7622c0f94fd82a": 0.000264
+      },
+      "post_gate_chunk_ids": [
+        "62abc2fa52e4f140",
+        "4bde46c0f803ebed"
+      ],
+      "post_gate_scores": {
+        "62abc2fa52e4f140": 0.899288,
+        "4bde46c0f803ebed": 0.857813
+      },
+      "candidate_chunk_ids": [
+        "62abc2fa52e4f140",
+        "4bde46c0f803ebed",
+        "7c7622c0f94fd82a",
+        "9e8696804af071b7",
+        "e341e16f5f5826e6",
+        "3656a4fc6e7999e8",
+        "cdf9e050c3fd16f2",
+        "a0d984a28508755a"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 8,
+      "sparse_count": 6
+    },
+    {
+      "id": "breaking-airflow-3.1.3",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "3.1.2",
+      "target_version": "3.1.3",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "2c2f881492f96aaf"
+      ],
+      "pre_gate_chunk_ids": [
+        "2c2f881492f96aaf",
+        "43c468b1437e8770",
+        "5acd05345e3956c3",
+        "8401b051831c0465",
+        "faaabe21c8f97578"
+      ],
+      "pre_gate_scores": {
+        "2c2f881492f96aaf": 0.918274,
+        "43c468b1437e8770": 0.030007,
+        "5acd05345e3956c3": 0.000335,
+        "8401b051831c0465": 0.000151,
+        "faaabe21c8f97578": 9.6e-05
+      },
+      "post_gate_chunk_ids": [
+        "2c2f881492f96aaf"
+      ],
+      "post_gate_scores": {
+        "2c2f881492f96aaf": 0.918274
+      },
+      "candidate_chunk_ids": [
+        "faaabe21c8f97578",
+        "2c2f881492f96aaf",
+        "6ca336a970004222",
+        "43c468b1437e8770",
+        "5acd05345e3956c3",
+        "8401b051831c0465",
+        "d54a8042d1948d65",
+        "e5bfb426854fb69e",
+        "830583eb76cf1cfa",
+        "26ed67360f9a4ee6"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 10,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-airflow-3.2.0",
+      "kind": "breaking",
+      "package": "airflow",
+      "current_version": "3.1.8",
+      "target_version": "3.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c026d5e5a1146247",
+        "dcc73ccafe608d97",
+        "a44fb9ec9b53ce40",
+        "348149525db747d4",
+        "17619d6e12ddb31b"
+      ],
+      "pre_gate_chunk_ids": [
+        "8e8973bdc3e9260c",
+        "1e142417f75a95dc",
+        "6d66c4437a784aab",
+        "a44fb9ec9b53ce40",
+        "1a3cad86787415d5"
+      ],
+      "pre_gate_scores": {
+        "8e8973bdc3e9260c": 0.988679,
+        "1e142417f75a95dc": 0.969574,
+        "6d66c4437a784aab": 0.941628,
+        "a44fb9ec9b53ce40": 0.940261,
+        "1a3cad86787415d5": 0.908724
+      },
+      "post_gate_chunk_ids": [
+        "8e8973bdc3e9260c",
+        "1e142417f75a95dc",
+        "6d66c4437a784aab",
+        "a44fb9ec9b53ce40",
+        "1a3cad86787415d5"
+      ],
+      "post_gate_scores": {
+        "8e8973bdc3e9260c": 0.988679,
+        "1e142417f75a95dc": 0.969574,
+        "6d66c4437a784aab": 0.941628,
+        "a44fb9ec9b53ce40": 0.940261,
+        "1a3cad86787415d5": 0.908724
+      },
+      "candidate_chunk_ids": [
+        "bd4b4938bfb74d28",
+        "dcc73ccafe608d97",
+        "15c842ef2e2b1208",
+        "6d66c4437a784aab",
+        "65a0ea7c01bbd881",
+        "db0fc05bd27e76da",
+        "68e8f9840dfee413",
+        "47a6f04e63ad7633",
+        "1a3cad86787415d5",
+        "2d2107b0248612d0",
+        "32557367bd7fbfde",
+        "dcb3d8149d368596",
+        "a44fb9ec9b53ce40",
+        "8e8973bdc3e9260c",
+        "a2695f25dd852e02",
+        "348149525db747d4",
+        "17619d6e12ddb31b",
+        "1e142417f75a95dc",
+        "dc786f6998e93056",
+        "d6c1c31a3c1fb144"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 0.2,
+      "post_gate_recall": 0.2,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [
+        "c026d5e5a1146247",
+        "dcc73ccafe608d97",
+        "348149525db747d4",
+        "17619d6e12ddb31b"
+      ],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 20,
+      "sparse_count": 15
+    },
+    {
+      "id": "breaking-argon2-cffi-21.2.0",
+      "kind": "breaking",
+      "package": "argon2-cffi",
+      "current_version": "21.1.0",
+      "target_version": "21.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "6e53b7cbc2d5dfd7"
+      ],
+      "pre_gate_chunk_ids": [
+        "6e53b7cbc2d5dfd7",
+        "b40ea29304dee39e",
+        "622f0f6e036fab32",
+        "b3728e8e4dc05b20"
+      ],
+      "pre_gate_scores": {
+        "6e53b7cbc2d5dfd7": 0.781826,
+        "b40ea29304dee39e": 8.1e-05,
+        "622f0f6e036fab32": 4.4e-05,
+        "b3728e8e4dc05b20": 2.3e-05
+      },
+      "post_gate_chunk_ids": [
+        "6e53b7cbc2d5dfd7"
+      ],
+      "post_gate_scores": {
+        "6e53b7cbc2d5dfd7": 0.781826
+      },
+      "candidate_chunk_ids": [
+        "6e53b7cbc2d5dfd7",
+        "b3728e8e4dc05b20",
+        "622f0f6e036fab32",
+        "b40ea29304dee39e"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 4,
+      "sparse_count": 1
+    },
+    {
+      "id": "breaking-argon2-cffi-23.1.0",
+      "kind": "breaking",
+      "package": "argon2-cffi",
+      "current_version": "21.3.0",
+      "target_version": "23.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "fbd605bf37a73fa0",
+        "d0a593d1f157502b"
+      ],
+      "pre_gate_chunk_ids": [
+        "d0a593d1f157502b",
+        "fbd605bf37a73fa0",
+        "ae6fd163517fcb49",
+        "6245133a4e8bc2c0",
+        "ce19f8b99ed5f9a8"
+      ],
+      "pre_gate_scores": {
+        "d0a593d1f157502b": 0.999319,
+        "fbd605bf37a73fa0": 0.979315,
+        "ae6fd163517fcb49": 0.000218,
+        "6245133a4e8bc2c0": 0.000127,
+        "ce19f8b99ed5f9a8": 0.00012
+      },
+      "post_gate_chunk_ids": [
+        "d0a593d1f157502b",
+        "fbd605bf37a73fa0"
+      ],
+      "post_gate_scores": {
+        "d0a593d1f157502b": 0.999319,
+        "fbd605bf37a73fa0": 0.979315
+      },
+      "candidate_chunk_ids": [
+        "d0a593d1f157502b",
+        "fbd605bf37a73fa0",
+        "ae6fd163517fcb49",
+        "c408262feaaf6045",
+        "ce19f8b99ed5f9a8",
+        "bf6e3d472a4b66c8",
+        "6245133a4e8bc2c0"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-ariadne-1.0.0",
+      "kind": "breaking",
+      "package": "ariadne",
+      "current_version": "0.29.0",
+      "target_version": "1.0.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "f79a3904a3bc4eac"
+      ],
+      "pre_gate_chunk_ids": [
+        "f79a3904a3bc4eac",
+        "85776a840f9afd03",
+        "51fab7df39ed642a",
+        "f129ee66c1acf3be",
+        "a5bf1a040a69dfc3"
+      ],
+      "pre_gate_scores": {
+        "f79a3904a3bc4eac": 0.998696,
+        "85776a840f9afd03": 0.94082,
+        "51fab7df39ed642a": 0.853387,
+        "f129ee66c1acf3be": 0.000245,
+        "a5bf1a040a69dfc3": 4.1e-05
+      },
+      "post_gate_chunk_ids": [
+        "f79a3904a3bc4eac",
+        "85776a840f9afd03",
+        "51fab7df39ed642a"
+      ],
+      "post_gate_scores": {
+        "f79a3904a3bc4eac": 0.998696,
+        "85776a840f9afd03": 0.94082,
+        "51fab7df39ed642a": 0.853387
+      },
+      "candidate_chunk_ids": [
+        "f79a3904a3bc4eac",
+        "85776a840f9afd03",
+        "51fab7df39ed642a",
+        "a5bf1a040a69dfc3",
+        "f129ee66c1acf3be"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 5,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-attrs-21.3.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "21.2.0",
+      "target_version": "21.3.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c74f0ddc4b91b7ca"
+      ],
+      "pre_gate_chunk_ids": [
+        "c74f0ddc4b91b7ca",
+        "a27c7dba8b62e51a",
+        "6c08cd77897c6ca2"
+      ],
+      "pre_gate_scores": {
+        "c74f0ddc4b91b7ca": 0.998846,
+        "a27c7dba8b62e51a": 0.015221,
+        "6c08cd77897c6ca2": 0.00141
+      },
+      "post_gate_chunk_ids": [
+        "c74f0ddc4b91b7ca"
+      ],
+      "post_gate_scores": {
+        "c74f0ddc4b91b7ca": 0.998846
+      },
+      "candidate_chunk_ids": [
+        "c74f0ddc4b91b7ca",
+        "6c08cd77897c6ca2",
+        "a27c7dba8b62e51a"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 3,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-attrs-22.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "21.4.0",
+      "target_version": "22.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "feb14805f1061256"
+      ],
+      "pre_gate_chunk_ids": [
+        "feb14805f1061256",
+        "6529f8d84798ad93",
+        "d07ba69d8c118dcb"
+      ],
+      "pre_gate_scores": {
+        "feb14805f1061256": 0.999063,
+        "6529f8d84798ad93": 0.000724,
+        "d07ba69d8c118dcb": 8.4e-05
+      },
+      "post_gate_chunk_ids": [
+        "feb14805f1061256"
+      ],
+      "post_gate_scores": {
+        "feb14805f1061256": 0.999063
+      },
+      "candidate_chunk_ids": [
+        "feb14805f1061256",
+        "6529f8d84798ad93",
+        "d07ba69d8c118dcb"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 3,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-attrs-22.2.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "22.1.0",
+      "target_version": "22.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "7dff8bcee0ca836d",
+        "311cd9bda74f5e7e"
+      ],
+      "pre_gate_chunk_ids": [
+        "7dff8bcee0ca836d",
+        "311cd9bda74f5e7e",
+        "1923907b007c4ad2",
+        "4e946fedda4f502e",
+        "6cd45c3b5e604e2f"
+      ],
+      "pre_gate_scores": {
+        "7dff8bcee0ca836d": 0.999432,
+        "311cd9bda74f5e7e": 0.997184,
+        "1923907b007c4ad2": 0.00116,
+        "4e946fedda4f502e": 0.000145,
+        "6cd45c3b5e604e2f": 0.000114
+      },
+      "post_gate_chunk_ids": [
+        "7dff8bcee0ca836d",
+        "311cd9bda74f5e7e"
+      ],
+      "post_gate_scores": {
+        "7dff8bcee0ca836d": 0.999432,
+        "311cd9bda74f5e7e": 0.997184
+      },
+      "candidate_chunk_ids": [
+        "7dff8bcee0ca836d",
+        "311cd9bda74f5e7e",
+        "1923907b007c4ad2",
+        "1929a4fcc3b5818e",
+        "3254d4169611d9e6",
+        "6cd45c3b5e604e2f",
+        "4e946fedda4f502e"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-attrs-23.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "22.2.0",
+      "target_version": "23.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "12356e7b7a685084",
+        "42637eb310214810"
+      ],
+      "pre_gate_chunk_ids": [
+        "12356e7b7a685084",
+        "42637eb310214810",
+        "20056b032da3d6f6",
+        "ec85de3806d944be",
+        "65162463c1e7c25a"
+      ],
+      "pre_gate_scores": {
+        "12356e7b7a685084": 0.999665,
+        "42637eb310214810": 0.998314,
+        "20056b032da3d6f6": 0.000771,
+        "ec85de3806d944be": 0.000169,
+        "65162463c1e7c25a": 0.000124
+      },
+      "post_gate_chunk_ids": [
+        "12356e7b7a685084",
+        "42637eb310214810"
+      ],
+      "post_gate_scores": {
+        "12356e7b7a685084": 0.999665,
+        "42637eb310214810": 0.998314
+      },
+      "candidate_chunk_ids": [
+        "12356e7b7a685084",
+        "42637eb310214810",
+        "20056b032da3d6f6",
+        "ec85de3806d944be",
+        "abb6118170b28d49",
+        "f2234b73b0a000f2",
+        "65162463c1e7c25a"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-attrs-24.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "23.2.0",
+      "target_version": "24.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "c82595d35b2ddeb1",
+        "60fc0081b1406e7e"
+      ],
+      "pre_gate_chunk_ids": [
+        "c82595d35b2ddeb1",
+        "60fc0081b1406e7e",
+        "a7210c00fba283aa",
+        "5219c672e831cae8",
+        "28e57bc39fc497ea"
+      ],
+      "pre_gate_scores": {
+        "c82595d35b2ddeb1": 0.998725,
+        "60fc0081b1406e7e": 0.998347,
+        "a7210c00fba283aa": 0.000527,
+        "5219c672e831cae8": 0.00026,
+        "28e57bc39fc497ea": 0.000175
+      },
+      "post_gate_chunk_ids": [
+        "c82595d35b2ddeb1",
+        "60fc0081b1406e7e"
+      ],
+      "post_gate_scores": {
+        "c82595d35b2ddeb1": 0.998725,
+        "60fc0081b1406e7e": 0.998347
+      },
+      "candidate_chunk_ids": [
+        "c82595d35b2ddeb1",
+        "60fc0081b1406e7e",
+        "a7210c00fba283aa",
+        "28e57bc39fc497ea",
+        "5219c672e831cae8",
+        "f633acfcfaed57d6",
+        "e6d27e579d50fbd1",
+        "3f3e292a0095154d"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 8,
+      "sparse_count": 3
+    },
+    {
+      "id": "breaking-attrs-24.2.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "24.1.0",
+      "target_version": "24.2.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "e2dd61b2106f60ea"
+      ],
+      "pre_gate_chunk_ids": [
+        "e2dd61b2106f60ea",
+        "7670107b7491d568",
+        "af39dafa195e6de7",
+        "5506238c1ae7257f",
+        "de05aeed20045d0b"
+      ],
+      "pre_gate_scores": {
+        "e2dd61b2106f60ea": 0.997317,
+        "7670107b7491d568": 0.443382,
+        "af39dafa195e6de7": 0.00026,
+        "5506238c1ae7257f": 0.000255,
+        "de05aeed20045d0b": 0.000175
+      },
+      "post_gate_chunk_ids": [
+        "e2dd61b2106f60ea",
+        "7670107b7491d568"
+      ],
+      "post_gate_scores": {
+        "e2dd61b2106f60ea": 0.997317,
+        "7670107b7491d568": 0.443382
+      },
+      "candidate_chunk_ids": [
+        "5506238c1ae7257f",
+        "7670107b7491d568",
+        "e2dd61b2106f60ea",
+        "de05aeed20045d0b",
+        "af39dafa195e6de7",
+        "6bbe008224aa7724",
+        "afc1d91679beb5a4"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 1
+    },
+    {
+      "id": "breaking-attrs-24.3.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "24.2.0",
+      "target_version": "24.3.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "e971de54abba9232"
+      ],
+      "pre_gate_chunk_ids": [
+        "e971de54abba9232",
+        "f8af482ed279e861",
+        "231e3466e6754a3f",
+        "b1a574204d8fc390",
+        "60a22d2535ba5966"
+      ],
+      "pre_gate_scores": {
+        "e971de54abba9232": 0.999514,
+        "f8af482ed279e861": 0.000561,
+        "231e3466e6754a3f": 0.000411,
+        "b1a574204d8fc390": 0.000241,
+        "60a22d2535ba5966": 0.000103
+      },
+      "post_gate_chunk_ids": [
+        "e971de54abba9232"
+      ],
+      "post_gate_scores": {
+        "e971de54abba9232": 0.999514
+      },
+      "candidate_chunk_ids": [
+        "e971de54abba9232",
+        "231e3466e6754a3f",
+        "f8af482ed279e861",
+        "b1a574204d8fc390",
+        "a4304b47b25ba6c5",
+        "8aa6fbb8ff617375",
+        "60a22d2535ba5966"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-attrs-25.4.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "25.3.0",
+      "target_version": "25.4.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "8e3b3f1b37697d79"
+      ],
+      "pre_gate_chunk_ids": [
+        "8e3b3f1b37697d79",
+        "757594b48776baa7",
+        "5baad87665453175",
+        "92ab46547ad17ca7",
+        "f114f88255ef8e79"
+      ],
+      "pre_gate_scores": {
+        "8e3b3f1b37697d79": 0.998467,
+        "757594b48776baa7": 0.000192,
+        "5baad87665453175": 0.000176,
+        "92ab46547ad17ca7": 0.000108,
+        "f114f88255ef8e79": 4e-05
+      },
+      "post_gate_chunk_ids": [
+        "8e3b3f1b37697d79"
+      ],
+      "post_gate_scores": {
+        "8e3b3f1b37697d79": 0.998467
+      },
+      "candidate_chunk_ids": [
+        "8e3b3f1b37697d79",
+        "5baad87665453175",
+        "9ccd313e3e6089df",
+        "757594b48776baa7",
+        "86ce320475e6ef42",
+        "f114f88255ef8e79",
+        "92ab46547ad17ca7"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-attrs-26.1.0",
+      "kind": "breaking",
+      "package": "attrs",
+      "current_version": "25.4.0",
+      "target_version": "26.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "913e48db59f8f288"
+      ],
+      "pre_gate_chunk_ids": [
+        "913e48db59f8f288",
+        "6dfc580e39f4ad3c",
+        "d19779fb4a0a843e",
+        "73d50b799d9a7cc8",
+        "362f6525277f8237"
+      ],
+      "pre_gate_scores": {
+        "913e48db59f8f288": 0.999382,
+        "6dfc580e39f4ad3c": 0.000612,
+        "d19779fb4a0a843e": 0.000265,
+        "73d50b799d9a7cc8": 0.00014,
+        "362f6525277f8237": 0.000121
+      },
+      "post_gate_chunk_ids": [
+        "913e48db59f8f288"
+      ],
+      "post_gate_scores": {
+        "913e48db59f8f288": 0.999382
+      },
+      "candidate_chunk_ids": [
+        "913e48db59f8f288",
+        "6dfc580e39f4ad3c",
+        "d19779fb4a0a843e",
+        "408ec896e1cdeeca",
+        "5d3fea1f727fb75e",
+        "73d50b799d9a7cc8",
+        "362f6525277f8237"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 7,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-authlib-1.1.0",
+      "kind": "breaking",
+      "package": "authlib",
+      "current_version": "1.0.1",
+      "target_version": "1.1.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "6426c328c9f0334c"
+      ],
+      "pre_gate_chunk_ids": [
+        "6426c328c9f0334c",
+        "85c5ad56d7f0e972"
+      ],
+      "pre_gate_scores": {
+        "6426c328c9f0334c": 0.999022,
+        "85c5ad56d7f0e972": 0.996231
+      },
+      "post_gate_chunk_ids": [
+        "6426c328c9f0334c",
+        "85c5ad56d7f0e972"
+      ],
+      "post_gate_scores": {
+        "6426c328c9f0334c": 0.999022,
+        "85c5ad56d7f0e972": 0.996231
+      },
+      "candidate_chunk_ids": [
+        "85c5ad56d7f0e972",
+        "6426c328c9f0334c"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 2,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-authlib-1.3.0",
+      "kind": "breaking",
+      "package": "authlib",
+      "current_version": "1.2.1",
+      "target_version": "1.3.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "405512ec2f630882"
+      ],
+      "pre_gate_chunk_ids": [
+        "405512ec2f630882",
+        "3598bede1af6a1e4"
+      ],
+      "pre_gate_scores": {
+        "405512ec2f630882": 0.999639,
+        "3598bede1af6a1e4": 9.9e-05
+      },
+      "post_gate_chunk_ids": [
+        "405512ec2f630882"
+      ],
+      "post_gate_scores": {
+        "405512ec2f630882": 0.999639
+      },
+      "candidate_chunk_ids": [
+        "405512ec2f630882",
+        "3598bede1af6a1e4"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 2,
+      "sparse_count": 1
+    },
+    {
+      "id": "breaking-authlib-1.4.0",
+      "kind": "breaking",
+      "package": "authlib",
+      "current_version": "1.3.2",
+      "target_version": "1.4.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "7a17887f13febe63"
+      ],
+      "pre_gate_chunk_ids": [
+        "7a17887f13febe63",
+        "449da93b3bac165e"
+      ],
+      "pre_gate_scores": {
+        "7a17887f13febe63": 0.999239,
+        "449da93b3bac165e": 4e-05
+      },
+      "post_gate_chunk_ids": [
+        "7a17887f13febe63"
+      ],
+      "post_gate_scores": {
+        "7a17887f13febe63": 0.999239
+      },
+      "candidate_chunk_ids": [
+        "7a17887f13febe63",
+        "449da93b3bac165e"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 2,
+      "sparse_count": 1
+    },
+    {
+      "id": "breaking-aiohttp-3.10.0",
+      "kind": "breaking",
+      "package": "aiohttp",
+      "current_version": "3.9.5",
+      "target_version": "3.10.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "a0ff455671796cb5"
+      ],
+      "pre_gate_chunk_ids": [
+        "a0ff455671796cb5",
+        "4b9bf96b5a48e577",
+        "a9117fc0b78205b9",
+        "a2a2ab2b79c3febd"
+      ],
+      "pre_gate_scores": {
+        "a0ff455671796cb5": 0.926725,
+        "4b9bf96b5a48e577": 0.001142,
+        "a9117fc0b78205b9": 0.001019,
+        "a2a2ab2b79c3febd": 0.000139
+      },
+      "post_gate_chunk_ids": [
+        "a0ff455671796cb5"
+      ],
+      "post_gate_scores": {
+        "a0ff455671796cb5": 0.926725
+      },
+      "candidate_chunk_ids": [
+        "a0ff455671796cb5",
+        "4b9bf96b5a48e577",
+        "a9117fc0b78205b9",
+        "a2a2ab2b79c3febd"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 4,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-aiohttp-3.11.0",
+      "kind": "breaking",
+      "package": "aiohttp",
+      "current_version": "3.10.11",
+      "target_version": "3.11.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "59e5bfd386b3eec2"
+      ],
+      "pre_gate_chunk_ids": [
+        "59e5bfd386b3eec2",
+        "fc9835aed4f95ab1",
+        "eae9df0a5ec3580a",
+        "303388b8bf231b1d"
+      ],
+      "pre_gate_scores": {
+        "59e5bfd386b3eec2": 0.732955,
+        "fc9835aed4f95ab1": 0.003263,
+        "eae9df0a5ec3580a": 0.000225,
+        "303388b8bf231b1d": 0.000103
+      },
+      "post_gate_chunk_ids": [
+        "59e5bfd386b3eec2"
+      ],
+      "post_gate_scores": {
+        "59e5bfd386b3eec2": 0.732955
+      },
+      "candidate_chunk_ids": [
+        "59e5bfd386b3eec2",
+        "fc9835aed4f95ab1",
+        "303388b8bf231b1d",
+        "eae9df0a5ec3580a"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 4,
+      "sparse_count": 2
+    },
+    {
+      "id": "breaking-aiohttp-3.14.0",
+      "kind": "breaking",
+      "package": "aiohttp",
+      "current_version": "3.13.5",
+      "target_version": "3.14.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "a08fad472ff84258"
+      ],
+      "pre_gate_chunk_ids": [
+        "a08fad472ff84258",
+        "d2c86b29c8a536a2",
+        "439f320928c4fa56",
+        "e0a78811ecd5d9be",
+        "659618d878f78c06"
+      ],
+      "pre_gate_scores": {
+        "a08fad472ff84258": 0.512419,
+        "d2c86b29c8a536a2": 0.009605,
+        "439f320928c4fa56": 0.006532,
+        "e0a78811ecd5d9be": 0.004025,
+        "659618d878f78c06": 0.000321
+      },
+      "post_gate_chunk_ids": [
+        "a08fad472ff84258"
+      ],
+      "post_gate_scores": {
+        "a08fad472ff84258": 0.512419
+      },
+      "candidate_chunk_ids": [
+        "a08fad472ff84258",
+        "439f320928c4fa56",
+        "d2c86b29c8a536a2",
+        "e0a78811ecd5d9be",
+        "843f0f32aee2f1ce",
+        "659618d878f78c06",
+        "e4de57a1cb1469ad",
+        "faeb86ca3d72695a"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 8,
+      "sparse_count": 5
+    },
+    {
+      "id": "breaking-anyio-4.0.0",
+      "kind": "breaking",
+      "package": "anyio",
+      "current_version": "0.0.0",
+      "target_version": "4.0.0",
+      "expected_status": "UPGRADE_REQUIRED",
+      "actual_status": "UPGRADE_REQUIRED",
+      "expected_chunk_ids": [
+        "282912b4f589b8b7"
+      ],
+      "pre_gate_chunk_ids": [
+        "282912b4f589b8b7",
+        "2669236cbec84686",
+        "843dc1aca3181f72"
+      ],
+      "pre_gate_scores": {
+        "282912b4f589b8b7": 0.993567,
+        "2669236cbec84686": 0.00694,
+        "843dc1aca3181f72": 0.000626
+      },
+      "post_gate_chunk_ids": [
+        "282912b4f589b8b7"
+      ],
+      "post_gate_scores": {
+        "282912b4f589b8b7": 0.993567
+      },
+      "candidate_chunk_ids": [
+        "282912b4f589b8b7",
+        "2669236cbec84686",
+        "843dc1aca3181f72"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": 1.0,
+      "post_gate_recall": 1.0,
+      "abstained": false,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 3,
+      "sparse_count": 3
+    },
+    {
+      "id": "clean-confluent-kafka-2.13.2",
+      "kind": "clean",
+      "package": "confluent-kafka",
+      "current_version": "2.13.0",
+      "target_version": "2.13.2",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "04cd795969c6ac24",
+        "5a8f96282b0d092a",
+        "861de9cffd178de9",
+        "450459eabccf2685"
+      ],
+      "pre_gate_scores": {
+        "04cd795969c6ac24": 0.002439,
+        "5a8f96282b0d092a": 0.000196,
+        "861de9cffd178de9": 3.6e-05,
+        "450459eabccf2685": 1.5e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "861de9cffd178de9",
+        "04cd795969c6ac24",
+        "5a8f96282b0d092a",
+        "450459eabccf2685"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 4,
+      "sparse_count": 2
+    },
+    {
+      "id": "clean-aiohttp-3.13.5",
+      "kind": "clean",
+      "package": "aiohttp",
+      "current_version": "3.13.4",
+      "target_version": "3.13.5",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "c44a5fa122ad7012"
+      ],
+      "pre_gate_scores": {
+        "c44a5fa122ad7012": 0.000129
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "c44a5fa122ad7012"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-ansible-2.22.1",
+      "kind": "clean",
+      "package": "ansible",
+      "current_version": "2.22.0",
+      "target_version": "2.22.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "035c227247c1165d",
+        "2692b671c4748c42"
+      ],
+      "pre_gate_scores": {
+        "035c227247c1165d": 0.000189,
+        "2692b671c4748c42": 5e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "035c227247c1165d",
+        "2692b671c4748c42"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 2,
+      "sparse_count": 1
+    },
+    {
+      "id": "clean-anyio-4.15.1",
+      "kind": "clean",
+      "package": "anyio",
+      "current_version": "4.15.0",
+      "target_version": "4.15.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "4192edda0d4e1eea"
+      ],
+      "pre_gate_scores": {
+        "4192edda0d4e1eea": 4.6e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "4192edda0d4e1eea"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-apscheduler-3.11.1",
+      "kind": "clean",
+      "package": "apscheduler",
+      "current_version": "3.11.0",
+      "target_version": "3.11.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "d478d81628904e34"
+      ],
+      "pre_gate_scores": {
+        "d478d81628904e34": 0.000183
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "d478d81628904e34"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-argon2-cffi-21.3.0",
+      "kind": "clean",
+      "package": "argon2-cffi",
+      "current_version": "21.2.0",
+      "target_version": "21.3.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "1bdda644bec1114b"
+      ],
+      "pre_gate_scores": {
+        "1bdda644bec1114b": 9.5e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "1bdda644bec1114b"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-ariadne-0.28.0",
+      "kind": "clean",
+      "package": "ariadne",
+      "current_version": "0.27.1",
+      "target_version": "0.28.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "225941facd158fef"
+      ],
+      "pre_gate_scores": {
+        "225941facd158fef": 0.000112
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "225941facd158fef"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-asyncpg-0.23.0",
+      "kind": "clean",
+      "package": "asyncpg",
+      "current_version": "0.22.0",
+      "target_version": "0.23.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "d4c0c96b4151a7e3"
+      ],
+      "pre_gate_scores": {
+        "d4c0c96b4151a7e3": 0.000146
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "d4c0c96b4151a7e3"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-attrs-23.2.0",
+      "kind": "clean",
+      "package": "attrs",
+      "current_version": "23.1.0",
+      "target_version": "23.2.0",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "7bd053af03e0e015",
+        "a0fdf7cdb9e76771",
+        "75e9ba2c6a96ad97",
+        "b1ebd6355c419002",
+        "54c9213693f522a8"
+      ],
+      "pre_gate_scores": {
+        "7bd053af03e0e015": 0.000364,
+        "a0fdf7cdb9e76771": 0.000315,
+        "75e9ba2c6a96ad97": 0.000162,
+        "b1ebd6355c419002": 6.5e-05,
+        "54c9213693f522a8": 1.8e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "a0fdf7cdb9e76771",
+        "7bd053af03e0e015",
+        "75e9ba2c6a96ad97",
+        "b1ebd6355c419002",
+        "54c9213693f522a8"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 5,
+      "sparse_count": 1
+    },
+    {
+      "id": "clean-authlib-1.9.9",
+      "kind": "clean",
+      "package": "authlib",
+      "current_version": "1.9.8",
+      "target_version": "1.9.9",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "30a3fda6244a4df9"
+      ],
+      "pre_gate_scores": {
+        "30a3fda6244a4df9": 0.000235
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "30a3fda6244a4df9"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-bandit-1.9.1",
+      "kind": "clean",
+      "package": "bandit",
+      "current_version": "1.9.0",
+      "target_version": "1.9.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "e1e12f5019a07737"
+      ],
+      "pre_gate_scores": {
+        "e1e12f5019a07737": 0.000393
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "e1e12f5019a07737"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-black-26.3.1",
+      "kind": "clean",
+      "package": "black",
+      "current_version": "26.3.0",
+      "target_version": "26.3.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "3017f1709f8f562e",
+        "2944cebd501bd6cc",
+        "53f107b2f3f25bc1"
+      ],
+      "pre_gate_scores": {
+        "3017f1709f8f562e": 0.000349,
+        "2944cebd501bd6cc": 8e-05,
+        "53f107b2f3f25bc1": 1.9e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "3017f1709f8f562e",
+        "2944cebd501bd6cc",
+        "53f107b2f3f25bc1"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 3,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-build-1.6.1",
+      "kind": "clean",
+      "package": "build",
+      "current_version": "1.6.0",
+      "target_version": "1.6.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "2cc8aeee65e96ad3",
+        "e189b2eb6f051ee7"
+      ],
+      "pre_gate_scores": {
+        "2cc8aeee65e96ad3": 0.000599,
+        "e189b2eb6f051ee7": 1.4e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "2cc8aeee65e96ad3",
+        "e189b2eb6f051ee7"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 2,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-cattrs-25.1.1",
+      "kind": "clean",
+      "package": "cattrs",
+      "current_version": "25.1.0",
+      "target_version": "25.1.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "880de26944efed48"
+      ],
+      "pre_gate_scores": {
+        "880de26944efed48": 4.9e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "880de26944efed48"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-celery-5.6.2",
+      "kind": "clean",
+      "package": "celery",
+      "current_version": "5.6.1",
+      "target_version": "5.6.2",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "728f035cd660f89a",
+        "3b6ce55d85963a19"
+      ],
+      "pre_gate_scores": {
+        "728f035cd660f89a": 0.001011,
+        "3b6ce55d85963a19": 2.4e-05
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "728f035cd660f89a",
+        "3b6ce55d85963a19"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 2,
+      "sparse_count": 0
+    },
+    {
+      "id": "clean-click-8.1.7",
+      "kind": "clean",
+      "package": "click",
+      "current_version": "8.1.6",
+      "target_version": "8.1.7",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [
+        "b22df97a2d9dba30"
+      ],
+      "pre_gate_scores": {
+        "b22df97a2d9dba30": 0.000132
+      },
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [
+        "b22df97a2d9dba30"
+      ],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 1,
+      "sparse_count": 1
+    },
+    {
+      "id": "unanswerable-aiohttp-3.14.6",
+      "kind": "unanswerable",
+      "package": "aiohttp",
+      "current_version": "3.14.5",
+      "target_version": "3.14.6",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [],
+      "pre_gate_scores": {},
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 0,
+      "sparse_count": 0
+    },
+    {
+      "id": "unanswerable-anyio-4.16.1",
+      "kind": "unanswerable",
+      "package": "anyio",
+      "current_version": "4.16.0",
+      "target_version": "4.16.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [],
+      "pre_gate_scores": {},
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 0,
+      "sparse_count": 0
+    },
+    {
+      "id": "unanswerable-black-26.12.1",
+      "kind": "unanswerable",
+      "package": "black",
+      "current_version": "26.12.0",
+      "target_version": "26.12.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [],
+      "pre_gate_scores": {},
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 0,
+      "sparse_count": 0
+    },
+    {
+      "id": "unanswerable-coverage-7.18.1",
+      "kind": "unanswerable",
+      "package": "coverage",
+      "current_version": "7.18.0",
+      "target_version": "7.18.1",
+      "expected_status": "ABSTAINED_NO_EVIDENCE",
+      "actual_status": "ABSTAINED_NO_EVIDENCE",
+      "expected_chunk_ids": [],
+      "pre_gate_chunk_ids": [],
+      "pre_gate_scores": {},
+      "post_gate_chunk_ids": [],
+      "post_gate_scores": {},
+      "candidate_chunk_ids": [],
+      "query": "breaking changes removed deprecated incompatible",
+      "pre_gate_recall": null,
+      "post_gate_recall": null,
+      "abstained": true,
+      "status_ok": true,
+      "missing_expected_ids": [],
+      "citation_count": 0,
+      "invalid_citation_count": 0,
+      "dense_count": 0,
+      "sparse_count": 0
+    }
+  ]
+}

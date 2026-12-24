@@ -115,3 +115,9 @@
 - depguard/loadtest/RESULTS.md: real 25-VU/60s run against live OSV + Groq/OpenRouter stack -- 70 complete iterations, 0 interrupted, 0/70 failed requests (0.00%), 140/140 checks, p50 25.13s / p95 38.33s / p99 40.36s; CPU-bound fp32 4-facet rerank on 2-core laptop dominates latency
 - README.md: top-3 candidate wording, updated eval table (0.9344) and imperfect-case list (airflow 1.20.0/2.7.0/3.2.0), load-test results summary, limitations and test counts
 - Tests: 310 passed, 4 deselected (default -m "not live")
+
+## ops: smoke-test Docker image and Cloud Run container contract
+- docker build --progress=plain -t depguard:smoke ./depguard succeeded (runtime image ~944 MB); builder downloaded both Xenova ONNX models and runtime stage installed libgomp1 + non-root appuser (uid 10001)
+- Local container smoke test with --memory=2g, injected PORT=18080, Qdrant/Redis on host.docker.internal, live OSV and live Groq/OpenRouter keys: health 200, POST /v1/analyze 200 UPGRADE_REQUIRED with validated citation (9.5 s cold / 3.5 s warm), ~436 MiB RSS, graceful SIGTERM shutdown in ~1.9 s, no API keys in image env/config
+- README.md: documented local container smoke-test evidence plus Cloud Run prerequisites (Secret Manager secrets, reachable Qdrant/Redis via HTTPS or Direct VPC egress)
+- Actual gcloud run deploy not executed: available GCP projects lack billing and Cloud Run/Cloud Build API access; container-side Cloud Run contract verified locally instead

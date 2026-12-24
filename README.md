@@ -301,6 +301,13 @@ docker run --rm -p 8080:8080 \
   depguard
 ```
 
+Local container smoke test (2026-12-24): the image built cleanly (~944 MB) and ran with a
+2 GiB memory limit, injected `PORT=18080`, non-root `appuser` (uid 10001), and a single
+uvicorn worker. `/v1/health` returned 200; `POST /v1/analyze` with live OSV, Qdrant, Redis
+and Groq returned `200 UPGRADE_REQUIRED` with a validated citation in 9.5 s cold / 3.5 s
+warm, using ~436 MiB RSS. `docker stop` shut down gracefully via SIGTERM in ~1.9 s, and
+the image config contains no embedded API keys.
+
 Deploy to Cloud Run (secrets injected at runtime, never baked into the image):
 
 ```bash
@@ -311,6 +318,16 @@ gcloud run deploy depguard \
   --set-env-vars QDRANT_URL=...,QDRANT_COLLECTION=changelogs \
   --set-secrets GROQ_API_KEY=groq-key:latest,OPENROUTER_API_KEY=openrouter-key:latest
 ```
+
+Cloud Run prerequisites: a billing-enabled project with the Cloud Run API enabled, the
+`groq-key` / `openrouter-key` secrets created in Secret Manager (with the runtime service
+account granted `roles/secretmanager.secretAccessor`), and a reachable Qdrant endpoint
+(Qdrant Cloud over HTTPS, or a private endpoint via Direct VPC egress). `REDIS_URL` is
+optional; set it to a reachable Redis (private Memorystore needs Direct VPC egress), or
+leave it unset and the cache degrades to misses without errors. The Dockerfile listens on
+Cloud Run's injected `$PORT`. The actual `gcloud run deploy` was not executed from the
+local dev machine because none of its GCP projects had billing/Cloud Run API access; the
+container-side Cloud Run contract above was verified locally instead.
 
 ---
 

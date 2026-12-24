@@ -1,13 +1,13 @@
 {
   "metrics": {
-    "pre_gate_recall_at_5": 0.9733333333333333,
-    "post_gate_recall_at_5": 0.9733333333333333,
+    "pre_gate_recall_at_5": 0.9344444444444445,
+    "post_gate_recall_at_5": 0.9344444444444445,
     "abstention_precision": 1.0,
     "citation_validity_rate": 1.0,
     "breaking_cases": 30,
     "clean_cases": 20,
-    "breaking_pre_gate_perfect": 29,
-    "breaking_post_gate_perfect": 29,
+    "breaking_pre_gate_perfect": 27,
+    "breaking_post_gate_perfect": 27,
     "clean_abstained": 20,
     "citations_returned": 0
   },
@@ -38,16 +38,12 @@
       ],
       "pre_gate_chunk_ids": [
         "0b76774f82715984",
-        "28ef16c66c5b04e4",
         "df8fc27a342b6554",
-        "603803e683fc0a2a",
         "7cf7011b347ae40c"
       ],
       "pre_gate_scores": {
         "0b76774f82715984": 0.99964,
-        "28ef16c66c5b04e4": 0.000638,
         "df8fc27a342b6554": 0.00014,
-        "603803e683fc0a2a": 2.7e-05,
         "7cf7011b347ae40c": 2e-05
       },
       "post_gate_chunk_ids": [
@@ -58,10 +54,8 @@
       },
       "candidate_chunk_ids": [
         "0b76774f82715984",
-        "df8fc27a342b6554",
         "7cf7011b347ae40c",
-        "28ef16c66c5b04e4",
-        "603803e683fc0a2a"
+        "df8fc27a342b6554"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -71,7 +65,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 5,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -87,16 +81,12 @@
       ],
       "pre_gate_chunk_ids": [
         "d30195cd72679917",
-        "c312afa0d634cd58",
         "7b6670cb11720117",
-        "b6057e4addbfbf76",
         "0e097452dcd1c99b"
       ],
       "pre_gate_scores": {
         "d30195cd72679917": 0.998621,
-        "c312afa0d634cd58": 0.109072,
         "7b6670cb11720117": 0.005314,
-        "b6057e4addbfbf76": 0.000491,
         "0e097452dcd1c99b": 0.000113
       },
       "post_gate_chunk_ids": [
@@ -108,16 +98,7 @@
       "candidate_chunk_ids": [
         "d30195cd72679917",
         "0e097452dcd1c99b",
-        "b6057e4addbfbf76",
-        "7b6670cb11720117",
-        "c312afa0d634cd58",
-        "239b62db25aa2ddf",
-        "325e5eb31a118ad2",
-        "c41cfc4566c2a7a2",
-        "e8d9eabadf3022be",
-        "ad0c5948e15be4d1",
-        "9d9c923e02c7fe43",
-        "91d48223bd2945e4"
+        "7b6670cb11720117"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -127,7 +108,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 12,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -144,16 +125,12 @@
       "pre_gate_chunk_ids": [
         "c8d4a8bc21a1f66e",
         "c12513e8cc2a3649",
-        "385e8fd1c3d35f33",
-        "47e56ee334370082",
-        "d1278918b899144c"
+        "385e8fd1c3d35f33"
       ],
       "pre_gate_scores": {
         "c8d4a8bc21a1f66e": 0.997646,
         "c12513e8cc2a3649": 0.000563,
-        "385e8fd1c3d35f33": 0.000366,
-        "47e56ee334370082": 8.9e-05,
-        "d1278918b899144c": 8.6e-05
+        "385e8fd1c3d35f33": 0.000366
       },
       "post_gate_chunk_ids": [
         "c8d4a8bc21a1f66e"
@@ -164,15 +141,7 @@
       "candidate_chunk_ids": [
         "c8d4a8bc21a1f66e",
         "c12513e8cc2a3649",
-        "385e8fd1c3d35f33",
-        "47e56ee334370082",
-        "60f0947219518d1b",
-        "57cca30331c2f01a",
-        "d1278918b899144c",
-        "0642f4001cc81026",
-        "5b2b97ed9b8d98c6",
-        "cef1ebe32cf20b71",
-        "8ee43e81a9396c0e"
+        "385e8fd1c3d35f33"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -182,7 +151,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 11,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -199,16 +168,12 @@
       "pre_gate_chunk_ids": [
         "5a922e0811742a26",
         "8e8a8d026f66ce7b",
-        "e4dcdf26f83e56ec",
-        "ed96eaa70609ec83",
-        "f30df7acd1cb6f86"
+        "97f14aaf939ae1de"
       ],
       "pre_gate_scores": {
         "5a922e0811742a26": 0.989363,
         "8e8a8d026f66ce7b": 0.010264,
-        "e4dcdf26f83e56ec": 3.8e-05,
-        "ed96eaa70609ec83": 3.7e-05,
-        "f30df7acd1cb6f86": 3e-05
+        "97f14aaf939ae1de": 2.8e-05
       },
       "post_gate_chunk_ids": [
         "5a922e0811742a26"
@@ -219,12 +184,7 @@
       "candidate_chunk_ids": [
         "5a922e0811742a26",
         "8e8a8d026f66ce7b",
-        "97f14aaf939ae1de",
-        "ed96eaa70609ec83",
-        "e4dcdf26f83e56ec",
-        "5f0560c898bcd0c2",
-        "f30df7acd1cb6f86",
-        "cd3dcf95661a2724"
+        "97f14aaf939ae1de"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -234,7 +194,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 8,
+      "dense_count": 3,
       "sparse_count": 1
     },
     {
@@ -251,16 +211,12 @@
       "pre_gate_chunk_ids": [
         "9e6539475654f152",
         "16bd749064813bba",
-        "1d29564bb2a4ddd6",
-        "a3a0ecdce7ad22a7",
-        "04a2807c02ec7504"
+        "a3a0ecdce7ad22a7"
       ],
       "pre_gate_scores": {
         "9e6539475654f152": 0.999186,
         "16bd749064813bba": 0.002163,
-        "1d29564bb2a4ddd6": 9.7e-05,
-        "a3a0ecdce7ad22a7": 5.9e-05,
-        "04a2807c02ec7504": 3.6e-05
+        "a3a0ecdce7ad22a7": 5.9e-05
       },
       "post_gate_chunk_ids": [
         "9e6539475654f152"
@@ -271,11 +227,7 @@
       "candidate_chunk_ids": [
         "9e6539475654f152",
         "16bd749064813bba",
-        "a3a0ecdce7ad22a7",
-        "fb51866b8b3017f0",
-        "1d29564bb2a4ddd6",
-        "04a2807c02ec7504",
-        "80c9d2bc1f3927f5"
+        "a3a0ecdce7ad22a7"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -285,7 +237,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 1
     },
     {
@@ -303,58 +255,40 @@
       "pre_gate_chunk_ids": [
         "fe79e2c46922b616",
         "4488fed63ebf27bf",
-        "63a50d8fc8b80eee",
-        "31630b787112b763",
-        "e47e0ea558ce2d73"
+        "31630b787112b763"
       ],
       "pre_gate_scores": {
         "fe79e2c46922b616": 0.972794,
         "4488fed63ebf27bf": 0.785634,
-        "63a50d8fc8b80eee": 0.770926,
-        "31630b787112b763": 0.664358,
-        "e47e0ea558ce2d73": 0.662879
+        "31630b787112b763": 0.664358
       },
       "post_gate_chunk_ids": [
         "fe79e2c46922b616",
         "4488fed63ebf27bf",
-        "63a50d8fc8b80eee",
-        "31630b787112b763",
-        "e47e0ea558ce2d73"
+        "31630b787112b763"
       ],
       "post_gate_scores": {
         "fe79e2c46922b616": 0.972794,
         "4488fed63ebf27bf": 0.785634,
-        "63a50d8fc8b80eee": 0.770926,
-        "31630b787112b763": 0.664358,
-        "e47e0ea558ce2d73": 0.662879
+        "31630b787112b763": 0.664358
       },
       "candidate_chunk_ids": [
         "fe79e2c46922b616",
         "4488fed63ebf27bf",
-        "31630b787112b763",
-        "63a50d8fc8b80eee",
-        "9e1f320eb511c6ae",
-        "e47e0ea558ce2d73",
-        "982692be9c6ef166",
-        "0cc9ee06b0bc30a7",
-        "3e149e992e8ba7b2",
-        "556c67ada34731bc",
-        "0b67f712c8adf2a8",
-        "512e86e29796892a",
-        "55050d3ee6f6bd29",
-        "8dc82cb190d488ce",
-        "392eead4a6051ffe"
+        "31630b787112b763"
       ],
       "query": "breaking changes removed deprecated incompatible",
-      "pre_gate_recall": 1.0,
-      "post_gate_recall": 1.0,
+      "pre_gate_recall": 0.5,
+      "post_gate_recall": 0.5,
       "abstained": false,
       "status_ok": true,
-      "missing_expected_ids": [],
+      "missing_expected_ids": [
+        "63a50d8fc8b80eee"
+      ],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 15,
-      "sparse_count": 5
+      "dense_count": 3,
+      "sparse_count": 3
     },
     {
       "id": "breaking-airflow-2.7.0",
@@ -371,62 +305,38 @@
       ],
       "pre_gate_chunk_ids": [
         "807804158df1c830",
-        "cc425a01f7f1eed5",
-        "d07acb6e06a00913",
-        "b4d9b25dca021fde",
-        "bd1866da19d87c3c"
+        "435a1d63d00564e8",
+        "2d07f8140d4c25cf"
       ],
       "pre_gate_scores": {
         "807804158df1c830": 0.994706,
-        "cc425a01f7f1eed5": 0.930715,
-        "d07acb6e06a00913": 0.470265,
-        "b4d9b25dca021fde": 0.421997,
-        "bd1866da19d87c3c": 0.30255
+        "435a1d63d00564e8": 0.04863,
+        "2d07f8140d4c25cf": 0.043602
       },
       "post_gate_chunk_ids": [
-        "807804158df1c830",
-        "cc425a01f7f1eed5",
-        "d07acb6e06a00913",
-        "b4d9b25dca021fde"
+        "807804158df1c830"
       ],
       "post_gate_scores": {
-        "807804158df1c830": 0.994706,
-        "cc425a01f7f1eed5": 0.930715,
-        "d07acb6e06a00913": 0.470265,
-        "b4d9b25dca021fde": 0.421997
+        "807804158df1c830": 0.994706
       },
       "candidate_chunk_ids": [
         "2d07f8140d4c25cf",
-        "807804158df1c830",
-        "d07acb6e06a00913",
-        "cc425a01f7f1eed5",
         "435a1d63d00564e8",
-        "15e49b10a0a106d1",
-        "d929fcf8943a81d3",
-        "b4d9b25dca021fde",
-        "bd1866da19d87c3c",
-        "ca3ff6aa89ea02fb",
-        "a667ca3abf6c24f6",
-        "1eeb0c98c7211835",
-        "29a4da1ee0c3d45a",
-        "7f8fbecd49eb924d",
-        "ae95891a267a7920",
-        "2457aaa0fb3b6d75",
-        "84be04fdbce80280",
-        "dd287b421ecb25ee",
-        "84a01061caf4d462",
-        "c9fb8cfa733859b5"
+        "807804158df1c830"
       ],
       "query": "breaking changes removed deprecated incompatible",
-      "pre_gate_recall": 1.0,
-      "post_gate_recall": 1.0,
+      "pre_gate_recall": 0.3333333333333333,
+      "post_gate_recall": 0.3333333333333333,
       "abstained": false,
       "status_ok": true,
-      "missing_expected_ids": [],
+      "missing_expected_ids": [
+        "b4d9b25dca021fde",
+        "cc425a01f7f1eed5"
+      ],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 20,
-      "sparse_count": 4
+      "dense_count": 3,
+      "sparse_count": 3
     },
     {
       "id": "breaking-airflow-2.9.0",
@@ -442,16 +352,12 @@
       "pre_gate_chunk_ids": [
         "bec5e81b051864ad",
         "e0341a263c6ad37d",
-        "bdf04a6b358b616b",
-        "298bcb148377154c",
-        "3c291fdf16be2bb6"
+        "bdf04a6b358b616b"
       ],
       "pre_gate_scores": {
         "bec5e81b051864ad": 0.778362,
         "e0341a263c6ad37d": 0.541395,
-        "bdf04a6b358b616b": 0.113003,
-        "298bcb148377154c": 0.048082,
-        "3c291fdf16be2bb6": 0.021223
+        "bdf04a6b358b616b": 0.113003
       },
       "post_gate_chunk_ids": [
         "bec5e81b051864ad",
@@ -464,20 +370,7 @@
       "candidate_chunk_ids": [
         "bec5e81b051864ad",
         "e0341a263c6ad37d",
-        "bdf04a6b358b616b",
-        "298bcb148377154c",
-        "8229f3559fbbd90c",
-        "a3569cad5cf6eff1",
-        "34027c8da8165c88",
-        "3c291fdf16be2bb6",
-        "f21a947d734fd2d6",
-        "9239c061521702c4",
-        "97f8008bab4a52b2",
-        "ba8ae92dead33b3c",
-        "eeba0d4c92f49fd2",
-        "cbd674b08ae95cea",
-        "e6be36029276317e",
-        "96f36266a9686f65"
+        "bdf04a6b358b616b"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -487,8 +380,8 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 16,
-      "sparse_count": 5
+      "dense_count": 3,
+      "sparse_count": 3
     },
     {
       "id": "breaking-airflow-2.11.0",
@@ -504,15 +397,11 @@
       "pre_gate_chunk_ids": [
         "62abc2fa52e4f140",
         "4bde46c0f803ebed",
-        "e341e16f5f5826e6",
-        "a0d984a28508755a",
         "7c7622c0f94fd82a"
       ],
       "pre_gate_scores": {
         "62abc2fa52e4f140": 0.899288,
         "4bde46c0f803ebed": 0.857813,
-        "e341e16f5f5826e6": 0.036576,
-        "a0d984a28508755a": 0.000285,
         "7c7622c0f94fd82a": 0.000264
       },
       "post_gate_chunk_ids": [
@@ -526,12 +415,7 @@
       "candidate_chunk_ids": [
         "62abc2fa52e4f140",
         "4bde46c0f803ebed",
-        "7c7622c0f94fd82a",
-        "9e8696804af071b7",
-        "e341e16f5f5826e6",
-        "3656a4fc6e7999e8",
-        "cdf9e050c3fd16f2",
-        "a0d984a28508755a"
+        "7c7622c0f94fd82a"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -541,8 +425,8 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 8,
-      "sparse_count": 6
+      "dense_count": 3,
+      "sparse_count": 3
     },
     {
       "id": "breaking-airflow-3.1.3",
@@ -558,15 +442,11 @@
       "pre_gate_chunk_ids": [
         "2c2f881492f96aaf",
         "43c468b1437e8770",
-        "5acd05345e3956c3",
-        "8401b051831c0465",
         "faaabe21c8f97578"
       ],
       "pre_gate_scores": {
         "2c2f881492f96aaf": 0.918274,
         "43c468b1437e8770": 0.030007,
-        "5acd05345e3956c3": 0.000335,
-        "8401b051831c0465": 0.000151,
         "faaabe21c8f97578": 9.6e-05
       },
       "post_gate_chunk_ids": [
@@ -578,14 +458,7 @@
       "candidate_chunk_ids": [
         "faaabe21c8f97578",
         "2c2f881492f96aaf",
-        "6ca336a970004222",
-        "43c468b1437e8770",
-        "5acd05345e3956c3",
-        "8401b051831c0465",
-        "d54a8042d1948d65",
-        "e5bfb426854fb69e",
-        "830583eb76cf1cfa",
-        "26ed67360f9a4ee6"
+        "43c468b1437e8770"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -595,7 +468,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 10,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -614,54 +487,29 @@
         "17619d6e12ddb31b"
       ],
       "pre_gate_chunk_ids": [
-        "8e8973bdc3e9260c",
-        "1e142417f75a95dc",
-        "6d66c4437a784aab",
-        "a44fb9ec9b53ce40",
-        "1a3cad86787415d5"
+        "bd4b4938bfb74d28",
+        "32557367bd7fbfde",
+        "dcc73ccafe608d97"
       ],
       "pre_gate_scores": {
-        "8e8973bdc3e9260c": 0.988679,
-        "1e142417f75a95dc": 0.969574,
-        "6d66c4437a784aab": 0.941628,
-        "a44fb9ec9b53ce40": 0.940261,
-        "1a3cad86787415d5": 0.908724
+        "bd4b4938bfb74d28": 0.894543,
+        "32557367bd7fbfde": 0.877017,
+        "dcc73ccafe608d97": 0.857622
       },
       "post_gate_chunk_ids": [
-        "8e8973bdc3e9260c",
-        "1e142417f75a95dc",
-        "6d66c4437a784aab",
-        "a44fb9ec9b53ce40",
-        "1a3cad86787415d5"
+        "bd4b4938bfb74d28",
+        "32557367bd7fbfde",
+        "dcc73ccafe608d97"
       ],
       "post_gate_scores": {
-        "8e8973bdc3e9260c": 0.988679,
-        "1e142417f75a95dc": 0.969574,
-        "6d66c4437a784aab": 0.941628,
-        "a44fb9ec9b53ce40": 0.940261,
-        "1a3cad86787415d5": 0.908724
+        "bd4b4938bfb74d28": 0.894543,
+        "32557367bd7fbfde": 0.877017,
+        "dcc73ccafe608d97": 0.857622
       },
       "candidate_chunk_ids": [
-        "bd4b4938bfb74d28",
         "dcc73ccafe608d97",
-        "15c842ef2e2b1208",
-        "6d66c4437a784aab",
-        "65a0ea7c01bbd881",
-        "db0fc05bd27e76da",
-        "68e8f9840dfee413",
-        "47a6f04e63ad7633",
-        "1a3cad86787415d5",
-        "2d2107b0248612d0",
         "32557367bd7fbfde",
-        "dcb3d8149d368596",
-        "a44fb9ec9b53ce40",
-        "8e8973bdc3e9260c",
-        "a2695f25dd852e02",
-        "348149525db747d4",
-        "17619d6e12ddb31b",
-        "1e142417f75a95dc",
-        "dc786f6998e93056",
-        "d6c1c31a3c1fb144"
+        "bd4b4938bfb74d28"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 0.2,
@@ -670,14 +518,14 @@
       "status_ok": true,
       "missing_expected_ids": [
         "c026d5e5a1146247",
-        "dcc73ccafe608d97",
+        "a44fb9ec9b53ce40",
         "348149525db747d4",
         "17619d6e12ddb31b"
       ],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 20,
-      "sparse_count": 15
+      "dense_count": 3,
+      "sparse_count": 3
     },
     {
       "id": "breaking-argon2-cffi-21.2.0",
@@ -692,13 +540,11 @@
       ],
       "pre_gate_chunk_ids": [
         "6e53b7cbc2d5dfd7",
-        "b40ea29304dee39e",
         "622f0f6e036fab32",
         "b3728e8e4dc05b20"
       ],
       "pre_gate_scores": {
         "6e53b7cbc2d5dfd7": 0.781826,
-        "b40ea29304dee39e": 8.1e-05,
         "622f0f6e036fab32": 4.4e-05,
         "b3728e8e4dc05b20": 2.3e-05
       },
@@ -711,8 +557,7 @@
       "candidate_chunk_ids": [
         "6e53b7cbc2d5dfd7",
         "b3728e8e4dc05b20",
-        "622f0f6e036fab32",
-        "b40ea29304dee39e"
+        "622f0f6e036fab32"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -722,7 +567,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 4,
+      "dense_count": 3,
       "sparse_count": 1
     },
     {
@@ -740,16 +585,12 @@
       "pre_gate_chunk_ids": [
         "d0a593d1f157502b",
         "fbd605bf37a73fa0",
-        "ae6fd163517fcb49",
-        "6245133a4e8bc2c0",
-        "ce19f8b99ed5f9a8"
+        "ae6fd163517fcb49"
       ],
       "pre_gate_scores": {
         "d0a593d1f157502b": 0.999319,
         "fbd605bf37a73fa0": 0.979315,
-        "ae6fd163517fcb49": 0.000218,
-        "6245133a4e8bc2c0": 0.000127,
-        "ce19f8b99ed5f9a8": 0.00012
+        "ae6fd163517fcb49": 0.000218
       },
       "post_gate_chunk_ids": [
         "d0a593d1f157502b",
@@ -762,11 +603,7 @@
       "candidate_chunk_ids": [
         "d0a593d1f157502b",
         "fbd605bf37a73fa0",
-        "ae6fd163517fcb49",
-        "c408262feaaf6045",
-        "ce19f8b99ed5f9a8",
-        "bf6e3d472a4b66c8",
-        "6245133a4e8bc2c0"
+        "ae6fd163517fcb49"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -776,7 +613,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -793,16 +630,12 @@
       "pre_gate_chunk_ids": [
         "f79a3904a3bc4eac",
         "85776a840f9afd03",
-        "51fab7df39ed642a",
-        "f129ee66c1acf3be",
-        "a5bf1a040a69dfc3"
+        "51fab7df39ed642a"
       ],
       "pre_gate_scores": {
         "f79a3904a3bc4eac": 0.998696,
         "85776a840f9afd03": 0.94082,
-        "51fab7df39ed642a": 0.853387,
-        "f129ee66c1acf3be": 0.000245,
-        "a5bf1a040a69dfc3": 4.1e-05
+        "51fab7df39ed642a": 0.853387
       },
       "post_gate_chunk_ids": [
         "f79a3904a3bc4eac",
@@ -817,9 +650,7 @@
       "candidate_chunk_ids": [
         "f79a3904a3bc4eac",
         "85776a840f9afd03",
-        "51fab7df39ed642a",
-        "a5bf1a040a69dfc3",
-        "f129ee66c1acf3be"
+        "51fab7df39ed642a"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -829,7 +660,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 5,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -933,16 +764,12 @@
       "pre_gate_chunk_ids": [
         "7dff8bcee0ca836d",
         "311cd9bda74f5e7e",
-        "1923907b007c4ad2",
-        "4e946fedda4f502e",
-        "6cd45c3b5e604e2f"
+        "1923907b007c4ad2"
       ],
       "pre_gate_scores": {
         "7dff8bcee0ca836d": 0.999432,
         "311cd9bda74f5e7e": 0.997184,
-        "1923907b007c4ad2": 0.00116,
-        "4e946fedda4f502e": 0.000145,
-        "6cd45c3b5e604e2f": 0.000114
+        "1923907b007c4ad2": 0.00116
       },
       "post_gate_chunk_ids": [
         "7dff8bcee0ca836d",
@@ -955,11 +782,7 @@
       "candidate_chunk_ids": [
         "7dff8bcee0ca836d",
         "311cd9bda74f5e7e",
-        "1923907b007c4ad2",
-        "1929a4fcc3b5818e",
-        "3254d4169611d9e6",
-        "6cd45c3b5e604e2f",
-        "4e946fedda4f502e"
+        "1923907b007c4ad2"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -969,7 +792,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -987,16 +810,12 @@
       "pre_gate_chunk_ids": [
         "12356e7b7a685084",
         "42637eb310214810",
-        "20056b032da3d6f6",
-        "ec85de3806d944be",
-        "65162463c1e7c25a"
+        "20056b032da3d6f6"
       ],
       "pre_gate_scores": {
         "12356e7b7a685084": 0.999665,
         "42637eb310214810": 0.998314,
-        "20056b032da3d6f6": 0.000771,
-        "ec85de3806d944be": 0.000169,
-        "65162463c1e7c25a": 0.000124
+        "20056b032da3d6f6": 0.000771
       },
       "post_gate_chunk_ids": [
         "12356e7b7a685084",
@@ -1009,11 +828,7 @@
       "candidate_chunk_ids": [
         "12356e7b7a685084",
         "42637eb310214810",
-        "20056b032da3d6f6",
-        "ec85de3806d944be",
-        "abb6118170b28d49",
-        "f2234b73b0a000f2",
-        "65162463c1e7c25a"
+        "20056b032da3d6f6"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1023,7 +838,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -1041,15 +856,11 @@
       "pre_gate_chunk_ids": [
         "c82595d35b2ddeb1",
         "60fc0081b1406e7e",
-        "a7210c00fba283aa",
-        "5219c672e831cae8",
         "28e57bc39fc497ea"
       ],
       "pre_gate_scores": {
         "c82595d35b2ddeb1": 0.998725,
         "60fc0081b1406e7e": 0.998347,
-        "a7210c00fba283aa": 0.000527,
-        "5219c672e831cae8": 0.00026,
         "28e57bc39fc497ea": 0.000175
       },
       "post_gate_chunk_ids": [
@@ -1063,12 +874,7 @@
       "candidate_chunk_ids": [
         "c82595d35b2ddeb1",
         "60fc0081b1406e7e",
-        "a7210c00fba283aa",
-        "28e57bc39fc497ea",
-        "5219c672e831cae8",
-        "f633acfcfaed57d6",
-        "e6d27e579d50fbd1",
-        "3f3e292a0095154d"
+        "28e57bc39fc497ea"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1078,7 +884,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 8,
+      "dense_count": 3,
       "sparse_count": 3
     },
     {
@@ -1095,16 +901,12 @@
       "pre_gate_chunk_ids": [
         "e2dd61b2106f60ea",
         "7670107b7491d568",
-        "af39dafa195e6de7",
-        "5506238c1ae7257f",
-        "de05aeed20045d0b"
+        "5506238c1ae7257f"
       ],
       "pre_gate_scores": {
         "e2dd61b2106f60ea": 0.997317,
         "7670107b7491d568": 0.443382,
-        "af39dafa195e6de7": 0.00026,
-        "5506238c1ae7257f": 0.000255,
-        "de05aeed20045d0b": 0.000175
+        "5506238c1ae7257f": 0.000255
       },
       "post_gate_chunk_ids": [
         "e2dd61b2106f60ea",
@@ -1117,11 +919,7 @@
       "candidate_chunk_ids": [
         "5506238c1ae7257f",
         "7670107b7491d568",
-        "e2dd61b2106f60ea",
-        "de05aeed20045d0b",
-        "af39dafa195e6de7",
-        "6bbe008224aa7724",
-        "afc1d91679beb5a4"
+        "e2dd61b2106f60ea"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1131,7 +929,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 1
     },
     {
@@ -1148,16 +946,12 @@
       "pre_gate_chunk_ids": [
         "e971de54abba9232",
         "f8af482ed279e861",
-        "231e3466e6754a3f",
-        "b1a574204d8fc390",
-        "60a22d2535ba5966"
+        "231e3466e6754a3f"
       ],
       "pre_gate_scores": {
         "e971de54abba9232": 0.999514,
         "f8af482ed279e861": 0.000561,
-        "231e3466e6754a3f": 0.000411,
-        "b1a574204d8fc390": 0.000241,
-        "60a22d2535ba5966": 0.000103
+        "231e3466e6754a3f": 0.000411
       },
       "post_gate_chunk_ids": [
         "e971de54abba9232"
@@ -1168,11 +962,7 @@
       "candidate_chunk_ids": [
         "e971de54abba9232",
         "231e3466e6754a3f",
-        "f8af482ed279e861",
-        "b1a574204d8fc390",
-        "a4304b47b25ba6c5",
-        "8aa6fbb8ff617375",
-        "60a22d2535ba5966"
+        "f8af482ed279e861"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1182,7 +972,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -1198,17 +988,13 @@
       ],
       "pre_gate_chunk_ids": [
         "8e3b3f1b37697d79",
-        "757594b48776baa7",
         "5baad87665453175",
-        "92ab46547ad17ca7",
-        "f114f88255ef8e79"
+        "9ccd313e3e6089df"
       ],
       "pre_gate_scores": {
         "8e3b3f1b37697d79": 0.998467,
-        "757594b48776baa7": 0.000192,
         "5baad87665453175": 0.000176,
-        "92ab46547ad17ca7": 0.000108,
-        "f114f88255ef8e79": 4e-05
+        "9ccd313e3e6089df": 2.9e-05
       },
       "post_gate_chunk_ids": [
         "8e3b3f1b37697d79"
@@ -1218,12 +1004,8 @@
       },
       "candidate_chunk_ids": [
         "8e3b3f1b37697d79",
-        "5baad87665453175",
         "9ccd313e3e6089df",
-        "757594b48776baa7",
-        "86ce320475e6ef42",
-        "f114f88255ef8e79",
-        "92ab46547ad17ca7"
+        "5baad87665453175"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1233,7 +1015,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -1250,16 +1032,12 @@
       "pre_gate_chunk_ids": [
         "913e48db59f8f288",
         "6dfc580e39f4ad3c",
-        "d19779fb4a0a843e",
-        "73d50b799d9a7cc8",
-        "362f6525277f8237"
+        "d19779fb4a0a843e"
       ],
       "pre_gate_scores": {
         "913e48db59f8f288": 0.999382,
         "6dfc580e39f4ad3c": 0.000612,
-        "d19779fb4a0a843e": 0.000265,
-        "73d50b799d9a7cc8": 0.00014,
-        "362f6525277f8237": 0.000121
+        "d19779fb4a0a843e": 0.000265
       },
       "post_gate_chunk_ids": [
         "913e48db59f8f288"
@@ -1270,11 +1048,7 @@
       "candidate_chunk_ids": [
         "913e48db59f8f288",
         "6dfc580e39f4ad3c",
-        "d19779fb4a0a843e",
-        "408ec896e1cdeeca",
-        "5d3fea1f727fb75e",
-        "73d50b799d9a7cc8",
-        "362f6525277f8237"
+        "d19779fb4a0a843e"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1284,7 +1058,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 7,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -1423,14 +1197,12 @@
       "pre_gate_chunk_ids": [
         "a0ff455671796cb5",
         "4b9bf96b5a48e577",
-        "a9117fc0b78205b9",
-        "a2a2ab2b79c3febd"
+        "a9117fc0b78205b9"
       ],
       "pre_gate_scores": {
         "a0ff455671796cb5": 0.926725,
         "4b9bf96b5a48e577": 0.001142,
-        "a9117fc0b78205b9": 0.001019,
-        "a2a2ab2b79c3febd": 0.000139
+        "a9117fc0b78205b9": 0.001019
       },
       "post_gate_chunk_ids": [
         "a0ff455671796cb5"
@@ -1441,8 +1213,7 @@
       "candidate_chunk_ids": [
         "a0ff455671796cb5",
         "4b9bf96b5a48e577",
-        "a9117fc0b78205b9",
-        "a2a2ab2b79c3febd"
+        "a9117fc0b78205b9"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1452,7 +1223,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 4,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -1469,13 +1240,11 @@
       "pre_gate_chunk_ids": [
         "59e5bfd386b3eec2",
         "fc9835aed4f95ab1",
-        "eae9df0a5ec3580a",
         "303388b8bf231b1d"
       ],
       "pre_gate_scores": {
         "59e5bfd386b3eec2": 0.732955,
         "fc9835aed4f95ab1": 0.003263,
-        "eae9df0a5ec3580a": 0.000225,
         "303388b8bf231b1d": 0.000103
       },
       "post_gate_chunk_ids": [
@@ -1487,8 +1256,7 @@
       "candidate_chunk_ids": [
         "59e5bfd386b3eec2",
         "fc9835aed4f95ab1",
-        "303388b8bf231b1d",
-        "eae9df0a5ec3580a"
+        "303388b8bf231b1d"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1498,7 +1266,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 4,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -1515,16 +1283,12 @@
       "pre_gate_chunk_ids": [
         "a08fad472ff84258",
         "d2c86b29c8a536a2",
-        "439f320928c4fa56",
-        "e0a78811ecd5d9be",
-        "659618d878f78c06"
+        "439f320928c4fa56"
       ],
       "pre_gate_scores": {
         "a08fad472ff84258": 0.512419,
         "d2c86b29c8a536a2": 0.009605,
-        "439f320928c4fa56": 0.006532,
-        "e0a78811ecd5d9be": 0.004025,
-        "659618d878f78c06": 0.000321
+        "439f320928c4fa56": 0.006532
       },
       "post_gate_chunk_ids": [
         "a08fad472ff84258"
@@ -1535,12 +1299,7 @@
       "candidate_chunk_ids": [
         "a08fad472ff84258",
         "439f320928c4fa56",
-        "d2c86b29c8a536a2",
-        "e0a78811ecd5d9be",
-        "843f0f32aee2f1ce",
-        "659618d878f78c06",
-        "e4de57a1cb1469ad",
-        "faeb86ca3d72695a"
+        "d2c86b29c8a536a2"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": 1.0,
@@ -1550,8 +1309,8 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 8,
-      "sparse_count": 5
+      "dense_count": 3,
+      "sparse_count": 3
     },
     {
       "id": "breaking-anyio-4.0.0",
@@ -1608,22 +1367,19 @@
       "pre_gate_chunk_ids": [
         "04cd795969c6ac24",
         "5a8f96282b0d092a",
-        "861de9cffd178de9",
-        "450459eabccf2685"
+        "861de9cffd178de9"
       ],
       "pre_gate_scores": {
         "04cd795969c6ac24": 0.002439,
         "5a8f96282b0d092a": 0.000196,
-        "861de9cffd178de9": 3.6e-05,
-        "450459eabccf2685": 1.5e-05
+        "861de9cffd178de9": 3.6e-05
       },
       "post_gate_chunk_ids": [],
       "post_gate_scores": {},
       "candidate_chunk_ids": [
         "861de9cffd178de9",
         "04cd795969c6ac24",
-        "5a8f96282b0d092a",
-        "450459eabccf2685"
+        "5a8f96282b0d092a"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": null,
@@ -1633,7 +1389,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 4,
+      "dense_count": 3,
       "sparse_count": 2
     },
     {
@@ -1868,25 +1624,19 @@
       "pre_gate_chunk_ids": [
         "7bd053af03e0e015",
         "a0fdf7cdb9e76771",
-        "75e9ba2c6a96ad97",
-        "b1ebd6355c419002",
-        "54c9213693f522a8"
+        "75e9ba2c6a96ad97"
       ],
       "pre_gate_scores": {
         "7bd053af03e0e015": 0.000364,
         "a0fdf7cdb9e76771": 0.000315,
-        "75e9ba2c6a96ad97": 0.000162,
-        "b1ebd6355c419002": 6.5e-05,
-        "54c9213693f522a8": 1.8e-05
+        "75e9ba2c6a96ad97": 0.000162
       },
       "post_gate_chunk_ids": [],
       "post_gate_scores": {},
       "candidate_chunk_ids": [
         "a0fdf7cdb9e76771",
         "7bd053af03e0e015",
-        "75e9ba2c6a96ad97",
-        "b1ebd6355c419002",
-        "54c9213693f522a8"
+        "75e9ba2c6a96ad97"
       ],
       "query": "breaking changes removed deprecated incompatible",
       "pre_gate_recall": null,
@@ -1896,7 +1646,7 @@
       "missing_expected_ids": [],
       "citation_count": 0,
       "invalid_citation_count": 0,
-      "dense_count": 5,
+      "dense_count": 3,
       "sparse_count": 1
     },
     {

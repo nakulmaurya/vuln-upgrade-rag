@@ -34,8 +34,8 @@ manifest ──▶ parse ──▶ OSV querybatch ──▶ minimal safe target 
    (`BAAI/bge-small-en-v1.5`, 384-dim, ONNX CPU) + Qdrant full-text BM25, strictly
    pre-filtered by integer-encoded semver:
    `package == X AND current_int < version_int <= target_int`.
-5. **Fusion + rerank** — RRF (`k = 60`) merges both legs; the top 20 candidates are scored by
-   a fp32 MiniLM ONNX cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`) against four
+5. **Fusion + rerank** — RRF (`k = 60`) merges both legs; the top 3 fused candidates are scored
+   by a fp32 MiniLM ONNX cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`) against four
    focused facet queries (`breaking changes`, `removed`, `deprecated`,
    `backwards incompatible changes`). Each chunk keeps its max facet score and the top 5
    survive.
@@ -220,16 +220,16 @@ Gates enforced by the harness (exit code 0 only when all pass):
 
 | Gate | Threshold | Result | Status |
 | --- | --- | --- | --- |
-| Pre-gate Reranked Recall@5 (30 breaking cases) | ≥ 0.85 | **0.9733** | PASS |
-| Post-gate Top-5 Recall@5 (30 breaking cases) | ≥ 0.85 | **0.9733** | PASS |
+| Pre-gate Reranked Recall@5 (30 breaking cases) | ≥ 0.85 | **0.9344** | PASS |
+| Post-gate Top-5 Recall@5 (30 breaking cases) | ≥ 0.85 | **0.9344** | PASS |
 | Strict Abstention Precision (20 clean/unanswerable cases) | ≥ 0.90 | **1.0000** | PASS |
 | Citation Validity Rate | 100% | **1.0000** | PASS (unit tests; harness stubs LLM) |
 
-Local verification run: 19-package fixture index (2,581 chunks), 29/30 breaking cases with
-perfect post-gate recall, 20/20 clean/unanswerable cases strictly abstained. The single
-imperfect case is `breaking-airflow-3.2.0` (5 expected chunks, 1 retrieved in top 5); the
-aggregate gate still clears with margin. Full case-level output is in
-`depguard/evals/reports/eval_report.json`.
+Local verification run: 19-package fixture index, 27/30 breaking cases with perfect
+pre/post-gate recall, 20/20 clean/unanswerable cases strictly abstained. The three
+imperfect cases are `breaking-airflow-1.20.0` (0.50), `breaking-airflow-2.7.0` (0.33) and
+`breaking-airflow-3.2.0` (0.20); the aggregate gates still clear with margin. Full
+case-level output is in `depguard/evals/reports/eval_report.json`.
 
 Run it locally against a running Qdrant (the harness seeds the fixture corpus automatically):
 
@@ -261,7 +261,25 @@ k6 run depguard/loadtest/k6_script.js
 k6 run -e API_URL=http://127.0.0.1:8080 depguard/loadtest/k6_script.js
 ```
 
-_Results pending — filled in from the local run._ See `depguard/loadtest/RESULTS.md`.
+### Latest local result (live OSV + LLM)
+
+Run against a single uvicorn worker, local Qdrant/Redis, live OSV, and live Groq
+(`openai/gpt-oss-120b`) with OpenRouter fallback on a 2-core / 4-thread dev laptop:
+
+| Metric | Result |
+| --- | --- |
+| Iterations | **70 completed, 0 interrupted** |
+| Failed HTTP requests | **0 / 70 (0.00%)** — threshold `rate==0` **PASS** |
+| Checks | **140 / 140 (100%)** |
+| Throughput | 0.911 iterations/s |
+| Latency p50 / p95 / p99 | **25.13 s / 38.33 s / 40.36 s** (avg 24.41 s, max 42.75 s) |
+
+All responses were HTTP 200 with valid report/telemetry structure; a warm sanity request
+also confirmed the live `UPGRADE_REQUIRED` path with a validated citation. The 0% error
+NFR holds, while latency is dominated by the CPU-bound 4-facet fp32 cross-encoder on the
+2-core laptop rather than I/O; the absolute latency is not representative of a scaled
+deployment. Environment, raw k6 output, and caveats are in
+[`depguard/loadtest/RESULTS.md`](depguard/loadtest/RESULTS.md).
 
 ---
 
@@ -299,7 +317,7 @@ gcloud run deploy depguard \
 ## Tests & CI
 
 ```bash
-python -m pytest -q              # 294 passed, 16 skipped, 4 deselected (default: -m "not live")
+python -m pytest -q              # 310 passed, 4 deselected (default: -m "not live")
 python -m pytest -m live -q      # live provider smoke tests (need API keys)
 ```
 
@@ -333,8 +351,10 @@ GitHub Actions (`.github/workflows/ci.yml`) runs two jobs on pushes and PRs:
   `ingestion/fetch_releases.py`.
 - **LLM synthesis is optional.** Without keys, reports include deterministic CVE/target
   data with abstained breaking-change summaries.
-- **Rerank cost.** Four facet queries per package multiply reranker latency; measured in
-  the load test above.
+- **Rerank cost.** Four facet queries per package multiply reranker latency; the local
+  25-VU k6 run measured p50 25.13 s / p95 38.33 s on a 2-core laptop, CPU-bound in the
+  fp32 cross-encoder. Scale CPU/replicas or reduce facets/candidates for stricter latency
+  targets; the 0% failed-request threshold passed.
 
 ---
 

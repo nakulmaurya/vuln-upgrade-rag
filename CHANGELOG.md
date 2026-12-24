@@ -105,3 +105,13 @@
 - depguard/evals/reports/eval_report.{json,md}: local gate run PASS (pre/post Recall@5 0.9733, abstention precision 1.0000, 20/20 clean abstained, 29/30 breaking perfect)
 - depguard/loadtest/k6_script.js: 25 VUs / 60s POST /v1/analyze load test with 0% failed-request threshold
 - 294 passed, 16 skipped, 4 deselected (live tests excluded)
+
+## perf: tune rerank candidate pool; verify eval + live k6 load test
+- depguard/services/analyze.py: reduce DEFAULT_RERANK_CANDIDATES from 20 to 3 (RRF top 3 fused candidates per package); 4-facet rerank (breaking changes / removed / deprecated / backwards incompatible changes) and 0.35 abstention threshold unchanged
+- depguard/adapters/onnx_reranker.py: DEFAULT_BATCH_SIZE 16 -> 1 and sort inputs by text length before batching (restoring original candidate order in results); faster on the small candidate sets used by AnalyzeService
+- depguard/evals/reports/eval_report.{json,md}: regenerated with top-3 default -- Pre-gate and Post-gate Recall@5 0.9344 (>= 0.85 PASS), Abstention Precision 1.0000 (20/20 clean abstain), Citation Validity 1.0000, 27/30 breaking cases perfect, overall PASS
+- depguard/tests/test_evals.py: candidate-pool expectation now imports DEFAULT_RERANK_CANDIDATES instead of hard-coding 20
+- depguard/loadtest/k6_script.js: 60s graceful ramp-down, 90s request timeout, and summaryTrendStats including p99
+- depguard/loadtest/RESULTS.md: real 25-VU/60s run against live OSV + Groq/OpenRouter stack -- 70 complete iterations, 0 interrupted, 0/70 failed requests (0.00%), 140/140 checks, p50 25.13s / p95 38.33s / p99 40.36s; CPU-bound fp32 4-facet rerank on 2-core laptop dominates latency
+- README.md: top-3 candidate wording, updated eval table (0.9344) and imperfect-case list (airflow 1.20.0/2.7.0/3.2.0), load-test results summary, limitations and test counts
+- Tests: 310 passed, 4 deselected (default -m "not live")

@@ -27,7 +27,7 @@ DEFAULT_MODEL_DIR = (
     Path(__file__).resolve().parent.parent / "models" / "ms-marco-MiniLM-L-6-v2"
 )
 MAX_LENGTH = 512
-DEFAULT_BATCH_SIZE = 16
+DEFAULT_BATCH_SIZE = 1
 DEFAULT_MAX_CONCURRENCY = 2
 DEFAULT_TOP_K = 5
 
@@ -109,12 +109,20 @@ class OnnxReranker:
         ]
 
     def _score_pairs(self, query: str, texts: list[str]) -> list[float]:
-        scores: list[float] = []
-        for start in range(0, len(texts), self._batch_size):
-            batch = [
-                (query, text) for text in texts[start : start + self._batch_size]
-            ]
-            scores.extend(self._score_batch(batch))
+        # Sort by length before batching, then restore input order. The
+        # tokenizer pads every pair in a batch to its longest member, so
+        # grouping similar lengths avoids padding short chunks up to the
+        # longest chunk's token count (the batch contents do not change any
+        # individual pair's score; attention masks hide padding).
+        order = sorted(range(len(texts)), key=lambda i: len(texts[i]))
+        ordered_scores: list[float] = []
+        for start in range(0, len(order), self._batch_size):
+            batch_indices = order[start : start + self._batch_size]
+            batch = [(query, texts[i]) for i in batch_indices]
+            ordered_scores.extend(self._score_batch(batch))
+        scores = [0.0] * len(texts)
+        for index, score in zip(order, ordered_scores):
+            scores[index] = score
         return scores
 
     def _score_batch(self, pairs: list[tuple[str, str]]) -> list[float]:

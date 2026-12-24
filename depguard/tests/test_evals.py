@@ -32,7 +32,11 @@ from depguard.evals.run_evals import (
     load_golden_set,
     recall_at_k,
 )
-from depguard.services.analyze import DEFAULT_RERANK_QUERIES, build_query
+from depguard.services.analyze import (
+    DEFAULT_RERANK_CANDIDATES,
+    DEFAULT_RERANK_QUERIES,
+    build_query,
+)
 
 REPO_EVALS = Path(__file__).resolve().parents[1] / "evals"
 GOLDEN_PATH = REPO_EVALS / "golden_set.json"
@@ -398,7 +402,7 @@ async def test_evaluate_cases_merges_facets_and_passes_gates():
     assert reranker.queries.count("removed") == 2
     assert len(reranker.queries) == 2 * len(DEFAULT_RERANK_QUERIES)
     assert retriever.calls[0]["package"] == "httpx"
-    assert retriever.calls[0]["top_k"] == 20
+    assert retriever.calls[0]["top_k"] == DEFAULT_RERANK_CANDIDATES
 
     by_id = {case.id: case for case in report.cases}
     httpx_case = by_id["b1"]

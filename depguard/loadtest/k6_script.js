@@ -1,4 +1,6 @@
 // k6 load test for POST /v1/analyze — 25 concurrent users for 60s (design.md §6).
+// The 60s graceful ramp-down lets in-flight analyze iterations drain after the
+// 60s load window on a 4-core CPU (the cross-encoder rerank stage is CPU-bound).
 //
 // Usage (with the API running against a seeded Qdrant):
 //   k6 run depguard/loadtest/k6_script.js
@@ -25,13 +27,15 @@ export const options = {
         { duration: '5s', target: 25 },
         { duration: '55s', target: 25 },
       ],
-      gracefulRampDown: '30s',
+      gracefulRampDown: '60s',
     },
   },
   thresholds: {
     // Design NFR: 0% 5xx / network errors at 25 concurrent users.
     http_req_failed: ['rate==0'],
   },
+  // Include p99 in the console + --summary-export output alongside the defaults.
+  summaryTrendStats: ['avg', 'min', 'med', 'max', 'p(90)', 'p(95)', 'p(99)'],
 };
 
 export default function () {
